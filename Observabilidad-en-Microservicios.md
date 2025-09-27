@@ -271,36 +271,35 @@ Además de Prometheus, Grafana y Jaeger, existen otras herramientas muy usadas q
 
 **ELK Stack (Elasticsearch, Logstash, Kibana)**
 
-* Descripción: Conjunto de herramientas para gestión y análisis de logs. Elasticsearch almacena, Logstash procesa y Kibana visualiza.
+El ELK Stack es un conjunto de herramientas de código abierto diseñado principalmente para la gestión y análisis de logs. Elasticsearch se encarga del almacenamiento y búsqueda de datos, Logstash procesa y transforma los registros, mientras que Kibana ofrece visualización interactiva. Es muy útil en sistemas donde los logs son la principal fuente de observabilidad, especialmente en aplicaciones distribuidas que generan grandes volúmenes de datos. ELK es gratuito en su versión básica, aunque existen distribuciones comerciales como Elastic Cloud con funciones adicionales.
 
-* Ventajas: Muy potente para manejar grandes volúmenes de registros.
+* Ventajas: potente capacidad de búsqueda en tiempo real, ecosistema maduro y flexible, gran comunidad de soporte.
 
-* Desventajas: Consume muchos recursos y puede ser complejo de configurar.
+* Desventajas: puede ser costoso de operar a gran escala, alto consumo de recursos, curva de aprendizaje pronunciada.
 
 **OpenTelemetry**
 
-* Descripción: Proyecto de código abierto que define estándares para recolectar métricas, logs y trazas. Se integra con múltiples backends (Prometheus, Jaeger, etc.).
+OpenTelemetry (OTel) es un proyecto abierto de la CNCF que busca estandarizar la forma en que las aplicaciones generan, recolectan y exportan métricas, logs y trazas. Su gran fortaleza es que no se centra en el almacenamiento o la visualización, sino en proporcionar un lenguaje común que puede integrarse con herramientas como Prometheus, Jaeger, Grafana o ELK. OpenTelemetry es totalmente gratuito y está pensado para ser la capa intermedia que facilite la interoperabilidad en entornos de múltiples proveedores.
 
-* Ventajas: Evita dependencia de una sola herramienta, altamente flexible.
+* Ventajas: estándar abierto, integración con casi cualquier backend de observabilidad, evita el vendor lock-in.
 
-* Desventajas: Aún en evolución, puede requerir esfuerzo de integración.
+* Desventajas: todavía está en evolución, algunas funciones no están 100% maduras, requiere herramientas externas para almacenamiento y visualización.
 
 **Datadog**
 
-* Descripción: Plataforma comercial “todo en uno” que ofrece monitoreo, trazabilidad, logs y seguridad.
+Datadog es una plataforma comercial de observabilidad en la nube que integra métricas, logs, trazas, seguridad y experiencia de usuario en un solo lugar. Está pensada para empresas que buscan una solución lista para usar sin tener que montar su propia infraestructura de observabilidad. Datadog no es gratuito, aunque ofrece pruebas temporales.
 
-* Ventajas: Fácil de usar, muy completa y sin necesidad de mantener infraestructura propia.
+* Ventajas: interfaz intuitiva, soporte integral para múltiples servicios cloud, despliegue rápido, alertas avanzadas.
 
-* Desventajas: Es de pago y puede ser costosa en sistemas grandes.
+* Desventajas: costo elevado en grandes entornos, dependencia de un proveedor externo, menos flexible que herramientas open source.
 
 **New Relic**
 
-* Descripción: Servicio de Application Performance Monitoring (APM). Muy popular en aplicaciones web y móviles.
+New Relic es otra plataforma SaaS de observabilidad muy popular en grandes organizaciones. Ofrece visibilidad completa del rendimiento de aplicaciones, microservicios, infraestructura y experiencia del usuario final. Su enfoque principal es el Application Performance Monitoring (APM), aunque también soporta métricas, logs y trazas. New Relic tiene un plan gratuito limitado, pero para entornos medianos o grandes se requieren planes pagos.
 
-* Ventajas: Gran detalle en rendimiento de aplicaciones, experiencia de usuario y métricas.
+* Ventajas: visión unificada del rendimiento de aplicaciones, fácil integración con frameworks y lenguajes, dashboards listos para usar.
 
-* Desventajas: Su versión gratuita es limitada; la completa es de pago.
-
+* Desventajas: puede ser costoso a gran escala, menos personalizable que soluciones open source, consumo de recursos del agente en aplicaciones críticas.
 
 ## 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
 
