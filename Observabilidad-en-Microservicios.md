@@ -203,7 +203,7 @@ Los modelos de madurez definen qué tan avanzado está un sistema en la práctic
 ## Prometheus:
 Prometheus es una herramienta de código abierto creada por SoundCloud y hoy parte de la Cloud Native Computing Foundation (CNCF). Se especializa en recolectar y almacenar métricas en forma de series temporales (ejemplo: uso de CPU en un minuto, número de peticiones por segundo). Usa su propio lenguaje de consultas, PromQL, lo que lo hace muy flexible.
 
-### ¿Cuándo se usa?
+**¿Cuándo se usa?**
 
 * Para monitorear infraestructura, servicios y aplicaciones en tiempo real.
 
@@ -211,7 +211,7 @@ Prometheus es una herramienta de código abierto creada por SoundCloud y hoy par
 
 * Cuando necesitas detectar patrones o anomalías a través de métricas numéricas.
 
-### Ventajas:
+**Ventajas:**
 
 * Gratuito y de código abierto.
 
@@ -219,17 +219,18 @@ Prometheus es una herramienta de código abierto creada por SoundCloud y hoy par
 
 * Amplia integración con otras herramientas (Grafana, Alertmanager).
 
-### Desventajas:
+**Desventajas:**
 
 * El almacenamiento de datos históricos es limitado.
 
 * No es ideal para logs ni para trazabilidad.
 
 * Puede requerir configuración compleja en sistemas grandes.
+
 ## Grafana:
 Grafana es una plataforma de visualización de datos que se integra con múltiples fuentes (Prometheus, MySQL, ElasticSearch, InfluxDB, etc.). Permite crear dashboards interactivos donde las métricas se presentan en gráficos, tablas o alertas visuales.
 
-### ¿Cuándo se usa?
+**¿Cuándo se usa?**
 
 * Para tener una vista centralizada y en tiempo real del estado de un sistema.
 
@@ -237,7 +238,7 @@ Grafana es una plataforma de visualización de datos que se integra con múltipl
 
 * En proyectos donde se necesita identificar patrones visualmente.
 
-### Ventajas:
+**Ventajas:**
 
 * Gratuito y de código abierto (con versión empresarial de pago).
 
@@ -245,7 +246,7 @@ Grafana es una plataforma de visualización de datos que se integra con múltipl
 
 * Dashboards personalizables y fáciles de compartir.
 
-### Desventajas:
+**Desventajas:**
 
 * Depende de otras herramientas para recolectar datos (no almacena métricas por sí sola).
 
@@ -255,7 +256,7 @@ Grafana es una plataforma de visualización de datos que se integra con múltipl
 
 Jaeger es una herramienta de trazabilidad distribuida creada por Uber y hoy parte de la CNCF. Permite seguir el recorrido de una petición a través de distintos microservicios, mostrando dónde se producen retrasos o errores. Es muy útil en arquitecturas complejas donde los problemas no se detectan fácilmente con solo métricas o logs.
 
-### ¿Cuándo se usa?
+**¿Cuándo se usa?**
 
 * Para diagnosticar problemas de rendimiento en microservicios.
 
@@ -263,7 +264,7 @@ Jaeger es una herramienta de trazabilidad distribuida creada por Uber y hoy part
 
 * En entornos con Kubernetes, Istio y OpenTelemetry.
 
-### Ventajas:
+**Ventajas:**
 
 * Gratuito y de código abierto.
 
@@ -271,16 +272,17 @@ Jaeger es una herramienta de trazabilidad distribuida creada por Uber y hoy part
 
 * Se integra con Prometheus, Grafana y OpenTelemetry.
 
-### Desventajas:
+**Desventajas:**
 
 * No maneja métricas ni logs (solo trazabilidad).
 
 * Requiere instrumentar las aplicaciones, lo que puede aumentar complejidad.
 
 ## Alternativas y complementos
+
 Además de Prometheus, Grafana y Jaeger, existen otras herramientas muy usadas que complementan la observabilidad:
 
-### ELK Stack (Elasticsearch, Logstash, Kibana)
+**Herramientas: ELK Stack (Elasticsearch, Logstash, Kibana)**
 
 * Descripción: Conjunto de herramientas para gestión y análisis de logs. Elasticsearch almacena, Logstash procesa y Kibana visualiza.
 
@@ -288,7 +290,7 @@ Además de Prometheus, Grafana y Jaeger, existen otras herramientas muy usadas q
 
 * Desventajas: Consume muchos recursos y puede ser complejo de configurar.
 
-### OpenTelemetry
+**OpenTelemetry**
 
 * Descripción: Proyecto de código abierto que define estándares para recolectar métricas, logs y trazas. Se integra con múltiples backends (Prometheus, Jaeger, etc.).
 
@@ -296,7 +298,7 @@ Además de Prometheus, Grafana y Jaeger, existen otras herramientas muy usadas q
 
 * Desventajas: Aún en evolución, puede requerir esfuerzo de integración.
 
-### Datadog
+**Datadog**
 
 * Descripción: Plataforma comercial “todo en uno” que ofrece monitoreo, trazabilidad, logs y seguridad.
 
@@ -304,13 +306,14 @@ Además de Prometheus, Grafana y Jaeger, existen otras herramientas muy usadas q
 
 * Desventajas: Es de pago y puede ser costosa en sistemas grandes.
 
-### New Relic
+**New Relic**
 
 * Descripción: Servicio de Application Performance Monitoring (APM). Muy popular en aplicaciones web y móviles.
 
 * Ventajas: Gran detalle en rendimiento de aplicaciones, experiencia de usuario y métricas.
 
 * Desventajas: Su versión gratuita es limitada; la completa es de pago.
+
 
 ## 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
 
