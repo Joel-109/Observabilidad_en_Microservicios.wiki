@@ -92,11 +92,13 @@ A continuación, se destacan los principales retos de los sistemas distribuidos 
 En arquitecturas basadas en microservicios, los conceptos de resiliencia, disponibilidad y observabilidad están profundamente interconectados. Cada uno cumple un rol diferente, pero en conjunto aseguran que los sistemas distribuidos funcionen de manera confiable:
 
 <br>
-La disponibilidad es la capacidad de que un servicio esté siempre operativo y accesible para los usuarios. En arquitecturas de microservicios, mantener una alta disponibilidad —por ejemplo, un 99.9% en un sistema de pagos en línea— es fundamental para garantizar la continuidad del negocio. Sin embargo, lograrlo requiere de observabilidad, ya que sin métricas, logs y trazas es imposible medir en tiempo real si el sistema cumple con los acuerdos de nivel de servicio (SLA/SLO).
+* La disponibilidad es la capacidad de que un servicio esté siempre operativo y accesible para los usuarios. En arquitecturas de microservicios, mantener una alta disponibilidad —por ejemplo, un 99.9% en un sistema de pagos en línea— es fundamental para garantizar la continuidad del negocio. Sin embargo, lograrlo requiere de observabilidad, ya que sin métricas, logs y trazas es imposible medir en tiempo real si el sistema cumple con los acuerdos de nivel de servicio (SLA/SLO).
+
 <br>
-La resiliencia se refiere a la habilidad de un sistema para resistir fallos y recuperarse rápidamente sin afectar la experiencia del usuario. En un entorno distribuido, si un microservicio como el de inventario falla, otros componentes deben seguir funcionando mediante mecanismos como reintentos, balanceo de carga o circuit breakers. Para que estas estrategias funcionen correctamente, la resiliencia depende de la observabilidad, que permite detectar el punto exacto de la falla y activar la respuesta adecuada.
+* La resiliencia se refiere a la habilidad de un sistema para resistir fallos y recuperarse rápidamente sin afectar la experiencia del usuario. En un entorno distribuido, si un microservicio como el de inventario falla, otros componentes deben seguir funcionando mediante mecanismos como reintentos, balanceo de carga o circuit breakers. Para que estas estrategias funcionen correctamente, la resiliencia depende de la observabilidad, que permite detectar el punto exacto de la falla y activar la respuesta adecuada.
 <br>
-La observabilidad actúa como el sistema nervioso central que conecta disponibilidad y resiliencia. Gracias a ella, los equipos pueden descubrir degradaciones, identificar la raíz de los problemas y validar si las estrategias de recuperación son efectivas. Por ejemplo, mediante tracing es posible saber si un error en la base de datos está afectando a la API de usuarios o si un aumento de latencia se debe a un problema en la red.
+
+* La observabilidad actúa como el sistema nervioso central que conecta disponibilidad y resiliencia. Gracias a ella, los equipos pueden descubrir degradaciones, identificar la raíz de los problemas y validar si las estrategias de recuperación son efectivas. Por ejemplo, mediante tracing es posible saber si un error en la base de datos está afectando a la API de usuarios o si un aumento de latencia se debe a un problema en la red.
 
 # 2. Principios Fundamentales de Observabilidad  
 
