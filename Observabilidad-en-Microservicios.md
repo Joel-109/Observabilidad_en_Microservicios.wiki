@@ -103,7 +103,7 @@ Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una reque
 
 
 
-6. # Referencias :D
+# 6. Referencias :D
 
 ¿Qué es la observabilidad?  noviembre de 2024 :https://www.ibm.com/mx-es/think/topics/observability 
 
