@@ -41,11 +41,40 @@ Transforman los datos recopilados en visualizaciones accionables mediante panele
 3. Análisis<br>
 Correlacionan y examinan los datos de múltiples fuentes para proporcionar insights prácticos. A diferencia de las herramientas tradicionales (APM), el software de observabilidad moderno se centra en métricas de nivel de servicio (SLI/SLO) y utiliza inteligencia artificial para destacar la información relevante, separando las señales importantes del "ruido".
 
+### ¿Por qué es clave en sistemas distribuidos?
 
 
+Los sistemas distribuidos, como los que usan arquitecturas de microservicios, presentan características que los hacen complejos de gestionar:
 
+* Múltiples componentes independientes
 
+Cada microservicio funciona de manera autónoma, pero colabora con otros. Esto dificulta entender el sistema en conjunto.
 
+La observabilidad permite tener una visión unificada del estado de toda la arquitectura.
+
+* Comunicación en red
+
+Las fallas no siempre se deben al código: pueden ser por latencia en la red, errores en APIs o pérdida de mensajes.
+
+Con trazabilidad (traces), se puede seguir el recorrido de cada petición y localizar dónde se produce la degradación.
+
+* Escalabilidad y elasticidad
+
+Los sistemas distribuidos escalan dinámicamente (contenedores que suben o bajan según demanda).
+
+La observabilidad asegura que este escalamiento no afecte la disponibilidad ni los acuerdos de nivel de servicio (SLA/SLO).
+
+* Alta variabilidad de fallos
+
+Un error puede provenir de un solo microservicio y propagarse.
+
+Con observabilidad, los equipos detectan fallos ocultos antes de que impacten a los usuarios finales.
+
+*Entornos dinámicos en la nube
+
+En Kubernetes, Docker o servicios serverless, los contenedores aparecen y desaparecen constantemente.
+
+Sin observabilidad, resulta casi imposible diagnosticar problemas en tiempo real.
 
 
 ### Referencias :D
