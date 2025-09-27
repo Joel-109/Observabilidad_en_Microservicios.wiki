@@ -84,7 +84,7 @@ A continuación, se destacan los principales retos de los sistemas distribuidos 
 
 * Sin observabilidad, resulta casi imposible diagnosticar problemas en tiempo real.
 
-### 1.4 Conceptos importantes resiliencia, disponibilidad y observabilidad en microservicios
+## 1.4 Conceptos importantes resiliencia, disponibilidad y observabilidad en microservicios
 
 En arquitecturas basadas en microservicios, los conceptos de resiliencia, disponibilidad y observabilidad están profundamente interconectados. Cada uno cumple un rol diferente, pero en conjunto aseguran que los sistemas distribuidos funcionen de manera confiable:
 
