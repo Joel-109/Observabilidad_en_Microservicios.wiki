@@ -38,16 +38,16 @@ Son medidas numéricas del rendimiento del sistema en el tiempo (ej. CPU, memori
 
 Las herramientas de observabilidad generalmente automatizan tres procesos clave para ayudar a las compañías a comprender sus pilas tecnológicas con mayor claridad:
 
-1. Recopilación de Datos<br>
+### Recopilación de Datos<br>
 Es la base de la observabilidad. Las herramientas recopilan, agregan y centralizan de forma continua toda la telemetría del sistema (métricas, registros y rastreos), incluyendo datos de CPU, memoria, latencia, disponibilidad, etc.
 
-2. Monitorización<br>
+### Monitorización<br>
 Transforman los datos recopilados en visualizaciones accionables mediante paneles de control. Estos permiten supervisar el estado de aplicaciones, servicios y objetivos empresariales en tiempo real, utilizando herramientas como mapas de dependencias para entender las relaciones entre componentes.
 
-3. Análisis<br>
+### Análisis<br>
 Correlacionan y examinan los datos de múltiples fuentes para proporcionar insights prácticos. A diferencia de las herramientas tradicionales (APM), el software de observabilidad moderno se centra en métricas de nivel de servicio (SLI/SLO) y utiliza inteligencia artificial para destacar la información relevante, separando las señales importantes del "ruido".
 
-### 1.3 ¿Por qué es clave en sistemas distribuidos?
+## 1.3 ¿Por qué es clave en sistemas distribuidos?
 
 Los sistemas distribuidos están formados por múltiples nodos o dispositivos interconectados que cooperan para realizar tareas complejas. Gracias a esta colaboración, ofrecen escalabilidad, tolerancia a fallos y alto rendimiento, lo que los hace fundamentales en aplicaciones como el comercio electrónico, el renderizado de video y la computación científica.
 
@@ -55,31 +55,31 @@ Dentro de este panorama, las arquitecturas basadas en microservicios se han vuel
 
 A continuación, se destacan los principales retos de los sistemas distribuidos y cómo la observabilidad ayuda a enfrentarlos:
 
-1. Múltiples componentes independientes
+### Múltiples componentes independientes
 
 * Cada microservicio funciona de manera autónoma, pero colabora con otros. Esto dificulta entender el sistema en conjunto.
 
 * La observabilidad permite tener una visión unificada del estado de toda la arquitectura.
 
-2. Comunicación en red
+### Comunicación en red
 
 * Las fallas no siempre se deben al código: pueden ser por latencia en la red, errores en APIs o pérdida de mensajes.
 
 * Con trazabilidad (traces), se puede seguir el recorrido de cada petición y localizar dónde se produce la degradación.
 
-3. Escalabilidad y elasticidad
+### Escalabilidad y elasticidad
 
 * Los sistemas distribuidos escalan dinámicamente (contenedores que suben o bajan según demanda).
 
 * La observabilidad asegura que este escalamiento no afecte la disponibilidad ni los acuerdos de nivel de servicio (SLA/SLO).
 
-4. Alta variabilidad de fallos
+### Alta variabilidad de fallos
 
 * Un error puede provenir de un solo microservicio y propagarse.
 
 * Con observabilidad, los equipos detectan fallos ocultos antes de que impacten a los usuarios finales.
 
-5. Entornos dinámicos en la nube
+### Entornos dinámicos en la nube
 
 * En Kubernetes, Docker o servicios serverless, los contenedores aparecen y desaparecen constantemente.
 
@@ -89,7 +89,7 @@ A continuación, se destacan los principales retos de los sistemas distribuidos 
 
 En arquitecturas basadas en microservicios, los conceptos de resiliencia, disponibilidad y observabilidad están profundamente interconectados. Cada uno cumple un rol diferente, pero en conjunto aseguran que los sistemas distribuidos funcionen de manera confiable:
 
-Disponibilidad
+### Disponibilidad
 
 * Es la capacidad de que un servicio esté operativo y accesible en todo momento.
 
@@ -97,7 +97,7 @@ Disponibilidad
 
 * Relación: sin observabilidad, resulta imposible medir en tiempo real si se cumple este nivel de servicio (SLA/SLO).
 
-Resiliencia
+### Resiliencia
 
 * Es la habilidad del sistema para resistir fallos y recuperarse rápidamente sin interrumpir la experiencia del usuario.
 
@@ -105,7 +105,7 @@ Resiliencia
 
 * Relación: la resiliencia depende de la observabilidad para detectar en qué punto exacto ocurre la falla y activar mecanismos de recuperación (circuit breakers, failover, etc.).
 
-Observabilidad
+### Observabilidad
 
 * Actúa como el sistema nervioso central que conecta disponibilidad y resiliencia.
 
@@ -115,7 +115,7 @@ Observabilidad
 
 # 2. Principios Fundamentales de Observabilidad
 
-#### 2.1 Diferencia entre monitoreo, logging y trazabilidad.
+## 2.1 Diferencia entre monitoreo, logging y trazabilidad.
 
 El monitoreo o métricas representan información agregable sobre el sistema. Son datos que permiten construir contadores o histogramas en un rango temporal, incluso en tiempo real. Su principal valor es mostrar qué ocurrió y cuándo ocurrió algo en el sistema, por ejemplo, el número de peticiones procesadas en un minuto o el porcentaje de errores en un servicio. Sin embargo, las métricas no suelen ofrecer un contexto detallado sobre el porqué de los problemas, ya que su alcance está más orientado a la visión general del comportamiento.
 
