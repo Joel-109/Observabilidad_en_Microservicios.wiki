@@ -112,15 +112,90 @@ En arquitecturas basadas en microservicios, los conceptos de resiliencia, dispon
 
 * Ejemplo: el tracing muestra si un error en la base de datos impacta a la API de usuarios o si un aumento de latencia proviene de la red.
 
-# 2. Principios Fundamentales de Observabilidad
+# 2. Principios Fundamentales de Observabilidad  
 
-## 2.1 Diferencia entre monitoreo, logging y trazabilidad.
+## 2.1. Las tres señales principales: métricas, logs y trazas  
 
-El monitoreo o métricas representan información agregable sobre el sistema. Son datos que permiten construir contadores o histogramas en un rango temporal, incluso en tiempo real. Su principal valor es mostrar qué ocurrió y cuándo ocurrió algo en el sistema, por ejemplo, el número de peticiones procesadas en un minuto o el porcentaje de errores en un servicio. Sin embargo, las métricas no suelen ofrecer un contexto detallado sobre el porqué de los problemas, ya que su alcance está más orientado a la visión general del comportamiento.
+La observabilidad moderna se fundamenta en tres tipos de señales o pilares que, combinados, permiten entender de forma integral el comportamiento de un sistema distribuido:  
 
-Por otro lado, el logging se enfoca en capturar eventos discretos acompañados de un contexto enriquecido. Este contexto añade información precisa sobre qué sucedió y en qué condiciones, lo que permite entender en detalle los errores o situaciones específicas. Aun así, el logging tiene un reto importante: genera grandes volúmenes de datos y ruido, por lo que requiere una política bien definida que determine qué se debe registrar y en qué nivel de detalle.
+1. **Monitoreo (Métricas)**  
+   - Representan información agregada del sistema, como contadores o histogramas en un rango temporal.  
+   - **Ejemplo:** número de peticiones procesadas en un minuto, porcentaje de errores en un servicio.  
+   - **Valor:** muestran *qué ocurrió* y *cuándo ocurrió*.  
+   - **Limitación:** no explican en detalle el *por qué* de los problemas.  
 
-Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una request. Una request es una transacción que atraviesa distintos sistemas desde su inicio hasta su fin. El tracing permite seguir esa petición a lo largo de múltiples microservicios, dividiendo su recorrido en spans que representan cada salto entre componentes. Gracias a esto, se obtiene una visión clara de cómo viaja la petición, cuánto tarda en cada paso y dónde pueden estar los cuellos de botella. Esta técnica es especialmente útil para estudiar problemas de rendimiento y depurar errores en sistemas distribuidos.
+2. **Logging (Registros)**  
+   - Capturan eventos discretos con un contexto enriquecido (ej. parámetros, IDs, timestamps).  
+   - **Ejemplo:** “Error 401: usuario no autorizado en el servicio de autenticación a las 14:23:11”.  
+   - **Valor:** permiten entender condiciones específicas y depurar errores.  
+   - **Limitación:** generan grandes volúmenes de datos y requieren políticas claras para evitar ruido.  
+
+3. **Trazabilidad (Tracing)**  
+   - Se centra en el ciclo de vida de una request a través de múltiples microservicios.  
+   - Divide el recorrido en **spans**, que representan cada salto entre componentes.  
+   - **Ejemplo:** seguimiento de una compra en línea → carrito → pago → inventario → envío.  
+   - **Valor:** detecta cuellos de botella y mide tiempos exactos de cada paso.  
+   - **Limitación:** exige instrumentación del sistema, lo que puede aumentar la complejidad.  
+
+---
+
+### 📊 Comparación de las tres señales principales  
+
+| Característica   | **Métricas**                              | **Logs**                                    | **Trazas**                                      |
+|------------------|-------------------------------------------|---------------------------------------------|------------------------------------------------|
+| **Qué muestran** | Estado general y tendencias.              | Eventos específicos con contexto.           | Ciclo de vida de una request.                  |
+| **Ejemplo**      | “2000 solicitudes/minuto, 1% errores”.    | “Error 500 en el servicio X a las 10:15:32”.| Request #123: API Gateway → Auth → DB (2.3s).  |
+| **Ventaja**      | Fácil de agregar y visualizar.            | Precisión y contexto detallado.             | Identificación de cuellos de botella.          |
+| **Limitación**   | No explica causas profundas.              | Gran volumen de datos.                      | Requiere instrumentación adicional.            |
+
+---
+
+## 2.2. Indicadores clave: latencia, tráfico, errores y saturación (método RED)  
+
+El **método RED** es una práctica recomendada para supervisar microservicios y se basa en medir cuatro indicadores fundamentales:  
+
+1. **Latencia** → tiempo de respuesta de una petición.  
+2. **Tráfico** → cantidad de peticiones procesadas en un periodo de tiempo.  
+3. **Errores** → tasa de fallos o respuestas incorrectas.  
+4. **Saturación** → nivel de uso de los recursos del sistema frente a su capacidad.  
+
+Estos indicadores permiten detectar anomalías de rendimiento y configurar alertas proactivas antes de que impacten a los usuarios.  
+
+---
+
+## 2.3. Modelos de madurez en observabilidad  
+
+Los modelos de madurez definen qué tan avanzado está un sistema en la práctica de observabilidad.  
+
+1. **Nivel 0 – Monitoreo básico**  
+   - Solo métricas de infraestructura (CPU, RAM, disco).  
+
+2. **Nivel 1 – Observabilidad inicial**  
+   - Métricas de aplicación (tiempos de respuesta, errores).  
+   - Recolección básica de logs.  
+
+3. **Nivel 2 – Observabilidad intermedia**  
+   - Implementación de trazabilidad distribuida.  
+   - Correlación entre métricas, logs y trazas.  
+   - Dashboards centralizados.  
+
+4. **Nivel 3 – Observabilidad avanzada**  
+   - Integración con SLI/SLO.  
+   - Uso de IA para correlación y priorización de incidentes.  
+   - Validación de resiliencia mediante *chaos engineering*.  
+
+---
+
+### 📊 Comparación de niveles de madurez  
+
+| **Nivel** | **Características principales**                       | **Limitaciones**                                   |
+|-----------|--------------------------------------------------------|---------------------------------------------------|
+| **0 – Monitoreo básico** | Métricas de infraestructura.                   | Sin visibilidad de aplicaciones.                  |
+| **1 – Inicial**           | Logs + métricas de aplicación.                | Difícil correlación de datos.                     |
+| **2 – Intermedio**        | Trazabilidad distribuida + dashboards.        | Mayor complejidad operativa.                      |
+| **3 – Avanzado**          | SLI/SLO + IA + chaos engineering.             | Mayor costo y necesidad de cultura DevOps madura. |
+
+---
 
 
 # 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
