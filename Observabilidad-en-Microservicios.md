@@ -90,12 +90,40 @@ Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una reque
 
 # 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
 
+Respuesta formal:
+* Prometheus: Plataforma de monitoreo y recolección de métricas diseñada para sistemas distribuidos.
+* Grafana: Herramienta de visualización que permite construir dashboards interactivos a partir de múltiples fuentes de datos.
+* Jaeger: Sistema de trazabilidad distribuida que permite seguir el ciclo de vida de las peticiones en arquitecturas de microservicios.
+
+Explicación didáctica:
+* Prometheus → Es como el que toma los signos vitales del sistema y los guarda en números (métricas).
+* Grafana → Convierte esos números en gráficos fáciles de entender, con tableros visuales.
+* Jaeger → Te muestra el “mapa” de una petición y por dónde pasó, para ver dónde se retrasó o falló.
+
+
 # 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
+
+Respuesta formal:
+
+La observabilidad permite detectar fallos en microservicios mediante el análisis combinado de métricas (para identificar anomalías), logs (para comprender el contexto del error) y trazas (para ubicar el punto exacto del fallo en el flujo de servicios). Con esta información, los equipos de desarrollo y operaciones pueden aplicar correcciones rápidas, optimizar recursos y prevenir la recurrencia de problemas.
+
+Explicación didáctica:
+Cuando algo no funciona en una aplicación hecha de microservicios:
+1. Métricas → Te avisan que algo anda mal (ejemplo: el tiempo de respuesta está muy alto).
+2. Logs → Te cuentan la historia de lo que pasó justo antes del error.
+3. Tracing → Te dice exactamente en qué servicio se trabó el proceso.
+Con esa información, los equipos pueden resolver el problema mucho más rápido y evitar que se repita.
+
 
 # 5. Configuración de alertas y dashboards. 
  * Prueba de Concepto (PoC): 
  * Configurar un dashboard de Grafana para monitorear un sistema de microservicios
 
+Respuesta formal:
+Las alertas son reglas configuradas sobre métricas que notifican a los equipos cuando se superan ciertos umbrales (ejemplo: uso de CPU > 80%). Los dashboards son interfaces gráficas, usualmente creadas en herramientas como Grafana, que permiten visualizar en tiempo real indicadores clave del sistema, facilitando el análisis y la toma de decisiones.
+Explicación didáctica:
+* Alertas: Son como alarmas. Se activan cuando algo sobrepasa un límite, por ejemplo, si un servicio usa demasiada memoria o deja de responder. Sirven para reaccionar a tiempo.
+* Dashboards (tableros): Son como el panel de control de un avión. Muestran en gráficos lo más importante del sistema: errores, velocidad de respuesta, cantidad de usuarios, etc. Gracias a ellos se puede ver la “salud” del sistema de un vistazo.
 
 
 
