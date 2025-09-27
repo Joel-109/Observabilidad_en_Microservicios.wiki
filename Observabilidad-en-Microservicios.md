@@ -43,9 +43,11 @@ Correlacionan y examinan los datos de múltiples fuentes para proporcionar insig
 
 ### ¿Por qué es clave en sistemas distribuidos?
 
-En primer lugar, Los sistemas distribuidos constan de múltiples dispositivos o nodos interconectados que trabajan en colaboración para realizar tareas complejas. Se utilizan en aplicaciones como comercio electrónico, renderizado de video y computación científica, ya que ofrecen escalabilidad, tolerancia a fallas y velocidad.
+Los sistemas distribuidos están formados por múltiples nodos o dispositivos interconectados que cooperan para realizar tareas complejas. Gracias a esta colaboración, ofrecen escalabilidad, tolerancia a fallos y alto rendimiento, lo que los hace fundamentales en aplicaciones como el comercio electrónico, el renderizado de video y la computación científica.
 
-En este contexto, los sistemas distribuidos que usan arquitecturas de microservicios, presentan características que los hacen complejos de gestionar:
+Dentro de este panorama, las arquitecturas basadas en microservicios se han vuelto especialmente comunes. Sin embargo, su naturaleza distribuida también las hace más difíciles de gestionar y diagnosticar. Aquí es donde la observabilidad se convierte en un componente esencial, ya que permite comprender y controlar entornos complejos a través de datos de telemetría.
+
+A continuación, se destacan los principales retos de los sistemas distribuidos y cómo la observabilidad ayuda a enfrentarlos:
 
 1. Múltiples componentes independientes
 
@@ -79,6 +81,24 @@ En este contexto, los sistemas distribuidos que usan arquitecturas de microservi
 
 # 2. Diferencia entre monitoreo, logging y trazabilidad.
 
+El monitoreo o métricas representan información agregable sobre el sistema. Son datos que permiten construir contadores o histogramas en un rango temporal, incluso en tiempo real. Su principal valor es mostrar qué ocurrió y cuándo ocurrió algo en el sistema, por ejemplo, el número de peticiones procesadas en un minuto o el porcentaje de errores en un servicio. Sin embargo, las métricas no suelen ofrecer un contexto detallado sobre el porqué de los problemas, ya que su alcance está más orientado a la visión general del comportamiento.
+
+Por otro lado, el logging se enfoca en capturar eventos discretos acompañados de un contexto enriquecido. Este contexto añade información precisa sobre qué sucedió y en qué condiciones, lo que permite entender en detalle los errores o situaciones específicas. Aun así, el logging tiene un reto importante: genera grandes volúmenes de datos y ruido, por lo que requiere una política bien definida que determine qué se debe registrar y en qué nivel de detalle.
+
+Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una request. Una request es una transacción que atraviesa distintos sistemas desde su inicio hasta su fin. El tracing permite seguir esa petición a lo largo de múltiples microservicios, dividiendo su recorrido en spans que representan cada salto entre componentes. Gracias a esto, se obtiene una visión clara de cómo viaja la petición, cuánto tarda en cada paso y dónde pueden estar los cuellos de botella. Esta técnica es especialmente útil para estudiar problemas de rendimiento y depurar errores en sistemas distribuidos.
+
+
+# 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
+
+# 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
+
+# 5. Configuración de alertas y dashboards. 
+ * Prueba de Concepto (PoC): 
+ * Configurar un dashboard de Grafana para monitorear un sistema de microservicios
+
+
+
+
 
 
 
@@ -89,5 +109,4 @@ En este contexto, los sistemas distribuidos que usan arquitecturas de microservi
 
 ¿Qué son los sistemas distribuidos? s.f splunk https://www.splunk.com/en_us/blog/learn/distributed-systems.html
 
-
-
+Observabilidad: logs, métricas y trazabilidad. nov 2019, https://medium.com/@rcougil/software-observabilidad-logs-m%C3%A9tricas-y-trazabilidad-d5bcca56608d
