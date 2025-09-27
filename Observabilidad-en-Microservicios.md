@@ -341,21 +341,3 @@ Medium (Cloud Native Daily) – Harnessing OpenTelemetry with Jaeger, ELK and Pr
 
 Grafana Labs – Jaeger Data Source. Documentación oficial de cómo Grafana integra Jaeger para trazabilidad.
 [https://grafana.com/docs/grafana/latest/datasources/jaeger/](https://grafana.com/docs/grafana/latest/datasources/jaeger/?utm_source=chatgpt.com)
----
-Wikipedia – Prometheus (software).(https://en.wikipedia.org/wiki/Prometheus_%28software%29)
-
-Medium – Pros and Cons of Prometheus. (https://medium.com/%40dogabudak/pros-and-cons-of-prometheus-b04ab3afcbf7)
-
-Medium – Prometheus: A Powerful Monitoring Solution. (https://medium.com/%40b0ld8/prometheus-a-powerful-monitoring-solution-pros-cons-ed8f193939ad)
-
-Dynatrace blog – What is Prometheus?. (https://www.dynatrace.com/news/blog/what-is-prometheus/)
-
-SigNoz – What Are The Benefits of Prometheus. (https://signoz.io/guides/what-are-the-benefits-of-prometheus/)
-
-MetricFire – Prometheus vs ELK. (https://www.metricfire.com/blog/prometheus-vs-elk/)
-
-Last9 – OpenTelemetry vs. ELK. (https://last9.io/blog/opentelemetry-vs-elk/)
-
-Medium – Harnessing OpenTelemetry with Jaeger, ELK and Prometheus. (https://medium.com/cloud-native-daily/harnessing-opentelemetry-with-jaeger-elk-and-prometheus-e06360de831a)
-
-Grafana docs – Jaeger data source. [enlace](https://grafana.com/docs/grafana/latest/datasources/jaeger/)
