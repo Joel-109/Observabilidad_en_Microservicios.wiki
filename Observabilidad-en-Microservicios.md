@@ -11,7 +11,7 @@ Hecho por:
 
 ## 1.1 ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
 
-La observabilidad se define, según IBM, como la capacidad de comprender el estado interno de un sistema complejo basándose únicamente en el conocimiento de sus salidas externas, es decir, en su telemetría.
+La observabilidad se define, según IBM, como la capacidad de comprender el estado interno de un sistema complejo basándose únicamente en el conocimiento de sus salidas externas, es decir, en su telemetría [1]
 
 Este concepto proviene de la teoría de control en ingeniería y ha sido adaptado al mundo tecnológico para garantizar la disponibilidad, el rendimiento y la seguridad de sistemas modernos en la nube.
 
@@ -32,6 +32,8 @@ Capturan el recorrido de principio a fin de cada solicitud a través de distinto
 * Métricas (Metrics)
 Son medidas numéricas del rendimiento del sistema en el tiempo (ej. CPU, memoria, latencia). Sirven para supervisar la salud general y detectar anomalías.
 
+[1]
+
 ## 1.2 ¿Cómo funcionan las herramientas de observabilidad?
 
 Las herramientas de observabilidad generalmente automatizan tres procesos clave para ayudar a las compañías a comprender sus pilas tecnológicas con mayor claridad:
@@ -46,11 +48,12 @@ Transforman los datos recopilados en visualizaciones accionables mediante panele
 **Análisis<br>**
 Correlacionan y examinan los datos de múltiples fuentes para proporcionar insights prácticos. A diferencia de las herramientas tradicionales (APM), el software de observabilidad moderno se centra en métricas de nivel de servicio (SLI/SLO) y utiliza inteligencia artificial para destacar la información relevante, separando las señales importantes del "ruido".
 
+[1]
 ## 1.3 ¿Por qué es clave en sistemas distribuidos?
 
-Los sistemas distribuidos están formados por múltiples nodos o dispositivos interconectados que cooperan para realizar tareas complejas. Gracias a esta colaboración, ofrecen escalabilidad, tolerancia a fallos y alto rendimiento, lo que los hace fundamentales en aplicaciones como el comercio electrónico, el renderizado de video y la computación científica.
+Los sistemas distribuidos están formados por múltiples nodos o dispositivos interconectados que cooperan para realizar tareas complejas. Gracias a esta colaboración, ofrecen escalabilidad, tolerancia a fallos y alto rendimiento, lo que los hace fundamentales en aplicaciones como el comercio electrónico, el renderizado de video y la computación científica. [2]
 
-Dentro de este panorama, las arquitecturas basadas en microservicios se han vuelto especialmente comunes. Sin embargo, su naturaleza distribuida también las hace más difíciles de gestionar y diagnosticar. Aquí es donde la observabilidad se convierte en un componente esencial, ya que permite comprender y controlar entornos complejos a través de datos de telemetría.
+Dentro de este panorama, las arquitecturas basadas en microservicios se han vuelto especialmente comunes. Sin embargo, su naturaleza distribuida también las hace más difíciles de gestionar y diagnosticar. Aquí es donde la observabilidad se convierte en un componente esencial, ya que permite comprender y controlar entornos complejos a través de datos de telemetría. [2]
 
 A continuación, se destacan los principales retos de los sistemas distribuidos y cómo la observabilidad ayuda a enfrentarlos:
 
@@ -84,33 +87,16 @@ A continuación, se destacan los principales retos de los sistemas distribuidos 
 
 * Sin observabilidad, resulta casi imposible diagnosticar problemas en tiempo real.
 
-## 1.4 Conceptos importantes resiliencia, disponibilidad y observabilidad en microservicios
+## 1.4 Conceptos importantes resiliencia, disponibilidad y observabilidad
 
 En arquitecturas basadas en microservicios, los conceptos de resiliencia, disponibilidad y observabilidad están profundamente interconectados. Cada uno cumple un rol diferente, pero en conjunto aseguran que los sistemas distribuidos funcionen de manera confiable:
 
-**Disponibilidad**
-
-* Es la capacidad de que un servicio esté operativo y accesible en todo momento.
-
-* Ejemplo: un sistema de pagos en línea debe garantizar un 99.9% de disponibilidad.
-
-* Relación: sin observabilidad, resulta imposible medir en tiempo real si se cumple este nivel de servicio (SLA/SLO).
-
-**Resiliencia**
-
-* Es la habilidad del sistema para resistir fallos y recuperarse rápidamente sin interrumpir la experiencia del usuario.
-
-* Ejemplo: si un microservicio de inventario falla, otros componentes pueden seguir funcionando mediante reintentos o balanceo de carga.
-
-* Relación: la resiliencia depende de la observabilidad para detectar en qué punto exacto ocurre la falla y activar mecanismos de recuperación (circuit breakers, failover, etc.).
-
-**Observabilidad**
-
-* Actúa como el sistema nervioso central que conecta disponibilidad y resiliencia.
-
-* Permite descubrir degradaciones, localizar la raíz de los fallos y validar si las estrategias de recuperación realmente funcionan.
-
-* Ejemplo: el tracing muestra si un error en la base de datos impacta a la API de usuarios o si un aumento de latencia proviene de la red.
+<br>
+La disponibilidad es la capacidad de que un servicio esté siempre operativo y accesible para los usuarios. En arquitecturas de microservicios, mantener una alta disponibilidad —por ejemplo, un 99.9% en un sistema de pagos en línea— es fundamental para garantizar la continuidad del negocio. Sin embargo, lograrlo requiere de observabilidad, ya que sin métricas, logs y trazas es imposible medir en tiempo real si el sistema cumple con los acuerdos de nivel de servicio (SLA/SLO).
+<br>
+La resiliencia se refiere a la habilidad de un sistema para resistir fallos y recuperarse rápidamente sin afectar la experiencia del usuario. En un entorno distribuido, si un microservicio como el de inventario falla, otros componentes deben seguir funcionando mediante mecanismos como reintentos, balanceo de carga o circuit breakers. Para que estas estrategias funcionen correctamente, la resiliencia depende de la observabilidad, que permite detectar el punto exacto de la falla y activar la respuesta adecuada.
+<br>
+La observabilidad actúa como el sistema nervioso central que conecta disponibilidad y resiliencia. Gracias a ella, los equipos pueden descubrir degradaciones, identificar la raíz de los problemas y validar si las estrategias de recuperación son efectivas. Por ejemplo, mediante tracing es posible saber si un error en la base de datos está afectando a la API de usuarios o si un aumento de latencia se debe a un problema en la red.
 
 # 2. Principios Fundamentales de Observabilidad  
 
@@ -137,6 +123,8 @@ La observabilidad moderna se fundamenta en tres tipos de señales o pilares que,
    - **Valor:** detecta cuellos de botella y mide tiempos exactos de cada paso.  
    - **Limitación:** exige instrumentación del sistema, lo que puede aumentar la complejidad.  
 
+[3]
+
 ---
 
 ###  Comparación de las tres señales principales  
@@ -154,10 +142,10 @@ La observabilidad moderna se fundamenta en tres tipos de señales o pilares que,
 
 El **método RED** es una práctica recomendada para supervisar microservicios y se basa en medir cuatro indicadores fundamentales:  
 
-1. **Latencia** → tiempo de respuesta de una petición.  
-2. **Tráfico** → cantidad de peticiones procesadas en un periodo de tiempo.  
-3. **Errores** → tasa de fallos o respuestas incorrectas.  
-4. **Saturación** → nivel de uso de los recursos del sistema frente a su capacidad.  
+1. **Latencia** : tiempo de respuesta de una petición.  
+2. **Tráfico** : cantidad de peticiones procesadas en un periodo de tiempo.  
+3. **Errores** : tasa de fallos o respuestas incorrectas.  
+4. **Saturación** : nivel de uso de los recursos del sistema frente a su capacidad.  
 
 Estos indicadores permiten detectar anomalías de rendimiento y configurar alertas proactivas antes de que impacten a los usuarios.  
 
@@ -342,12 +330,10 @@ Explicación didáctica:
 
 
 
-
-
 ## 6. Referencias :D
 
-¿Qué es la observabilidad?  noviembre de 2024 :https://www.ibm.com/mx-es/think/topics/observability 
+[1] IBM. (s.f.). ¿Qué es la observabilidad? Recuperado el 27 de septiembre de 2025, de https://www.ibm.com/mx-es/think/topics/observability
 
-¿Qué son los sistemas distribuidos? s.f splunk https://www.splunk.com/en_us/blog/learn/distributed-systems.html
+[2] Splunk. (s.f.). What are distributed systems? Splunk Blogs. Recuperado el 27 de septiembre de 2025, de https://www.splunk.com/en_us/blog/learn/distributed-systems.html
 
-Observabilidad: logs, métricas y trazabilidad. nov 2019, https://medium.com/@rcougil/software-observabilidad-logs-m%C3%A9tricas-y-trazabilidad-d5bcca56608d
+[3] Cougil, R. (2019, 11 de noviembre). Software, observabilidad: logs, métricas y trazabilidad. Medium. https://medium.com/@rcougil/software-observabilidad-logs-m%C3%A9tricas-y-trazabilidad-d5bcca56608d
