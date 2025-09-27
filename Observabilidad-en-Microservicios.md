@@ -313,3 +313,21 @@ Explicación didáctica:
 [2] Splunk. (s.f.). What are distributed systems? Splunk Blogs. Recuperado el 27 de septiembre de 2025, de https://www.splunk.com/en_us/blog/learn/distributed-systems.html
 
 [3] Cougil, R. (2019, 11 de noviembre). Software, observabilidad: logs, métricas y trazabilidad. Medium. https://medium.com/@rcougil/software-observabilidad-logs-m%C3%A9tricas-y-trazabilidad-d5bcca56608d
+
+Wikipedia – Prometheus (software).(https://en.wikipedia.org/wiki/Prometheus_%28software%29)
+
+Medium – Pros and Cons of Prometheus. (https://medium.com/%40dogabudak/pros-and-cons-of-prometheus-b04ab3afcbf7)
+
+Medium – Prometheus: A Powerful Monitoring Solution. (https://medium.com/%40b0ld8/prometheus-a-powerful-monitoring-solution-pros-cons-ed8f193939ad)
+
+Dynatrace blog – What is Prometheus?. (https://www.dynatrace.com/news/blog/what-is-prometheus/)
+
+SigNoz – What Are The Benefits of Prometheus. (https://signoz.io/guides/what-are-the-benefits-of-prometheus/)
+
+MetricFire – Prometheus vs ELK. (https://www.metricfire.com/blog/prometheus-vs-elk/)
+
+Last9 – OpenTelemetry vs. ELK. (https://last9.io/blog/opentelemetry-vs-elk/)
+
+Medium – Harnessing OpenTelemetry with Jaeger, ELK and Prometheus. (https://medium.com/cloud-native-daily/harnessing-opentelemetry-with-jaeger-elk-and-prometheus-e06360de831a)
+
+Grafana docs – Jaeger data source. [enlace](https://grafana.com/docs/grafana/latest/datasources/jaeger/)
