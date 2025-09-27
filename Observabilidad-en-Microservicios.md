@@ -98,28 +98,74 @@ Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una reque
 
 ## 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
 
-Respuesta formal:
-* Prometheus: Plataforma de monitoreo y recolección de métricas diseñada para sistemas distribuidos.
-* Grafana: Herramienta de visualización que permite construir dashboards interactivos a partir de múltiples fuentes de datos.
-* Jaeger: Sistema de trazabilidad distribuida que permite seguir el ciclo de vida de las peticiones en arquitecturas de microservicios.
+# Prometheus:
 
-Explicación didáctica:
-* Prometheus:
+* Es un sistema de monitoreo y recolección de métricas de código abierto desarrollado por SoundCloud.
 
-*Es un sistema de monitoreo y recolección de métricas de código abierto desarrollado por SoundCloud.
+* Está optimizado para almacenar series temporales (datos que cambian con el tiempo, como CPU, latencia o tráfico de red).
 
-*Está optimizado para almacenar series temporales (datos que cambian con el tiempo, como CPU, latencia o tráfico de red).
+* Usa un lenguaje propio llamado PromQL para consultar métricas.
 
-*Usa un lenguaje propio llamado PromQL para consultar métricas.
+* Se utiliza especialmente en entornos cloud-native y microservicios (ejemplo: Kubernetes).
 
-*Se utiliza especialmente en entornos cloud-native y microservicios (ejemplo: Kubernetes).
+* Es gratuito y tiene una comunidad activa.
 
-*Es gratuito y tiene una comunidad activa.
+# Grafana:
 
-Prometheus es un sistema de monitoreo y recolección de métricas de código abierto desarrollado originalmente por SoundCloud. Está diseñado para manejar series temporales, lo que lo hace ideal para medir datos que cambian con el tiempo, como el consumo de CPU, la latencia o el tráfico de red. Su lenguaje de consultas, PromQL, permite explorar y filtrar métricas de manera flexible, y se utiliza principalmente en entornos cloud-native y microservicios, como Kubernetes. Es gratuito y cuenta con una comunidad muy activa, lo que lo convierte en uno de los estándares más utilizados para el monitoreo moderno.
-* Grafana → Convierte esos números en gráficos fáciles de entender, con tableros visuales.
-* Jaeger → Te muestra el “mapa” de una petición y por dónde pasó, para ver dónde se retrasó o falló.
+* Es una herramienta de visualización de datos de código abierto.
 
+* Permite crear dashboards interactivos conectando diferentes fuentes (Prometheus, MySQL, ElasticSearch, etc.).
+
+* Se utiliza para centralizar la información en gráficos fáciles de interpretar.
+
+* Tiene versión gratuita y una versión comercial (Grafana Cloud) con funciones avanzadas y soporte empresarial.
+
+# Jaeger:
+
+* Es un sistema de tracing distribuido de código abierto creado por Uber.
+
+* Permite seguir el recorrido de una petición en arquitecturas complejas de microservicios.
+
+* Ayuda a identificar cuellos de botella, latencia excesiva o fallos en servicios específicos.
+
+* Es muy utilizado junto con Kubernetes, Istio y OpenTelemetry.
+
+* Es gratuito y de código abierto.
+
+# Alternativas y complementos
+Además de estas herramientas, existen otras muy usadas en observabilidad:
+
+* ELK Stack (Elasticsearch, Logstash, Kibana):
+
+ * Conjunto de herramientas de código abierto enfocado en gestión de logs.
+
+ * Elasticsearch almacena datos, Logstash procesa y Kibana los visualiza.
+
+ * Es popular para analizar grandes volúmenes de registros.
+
+* OpenTelemetry:
+
+ * Proyecto de código abierto que define estándares para recolectar métricas, logs y trazas.
+
+ * Se integra con múltiples herramientas (Prometheus, Jaeger, Grafana).
+
+ * Su ventaja es que evita quedar atado a una sola solución.
+
+* Datadog:
+
+ * Plataforma comercial que ofrece monitoreo, logging, tracing y seguridad en un mismo servicio.
+
+ * Ideal para empresas que buscan una solución todo-en-uno sin preocuparse por la infraestructura.
+
+ * Es de pago, aunque tiene pruebas gratuitas.
+
+* New Relic:
+
+ * Servicio comercial muy usado para Application Performance Monitoring (APM).
+
+ * Permite analizar el rendimiento de aplicaciones, detectar errores y optimizar la experiencia del usuario.
+
+ * Tiene planes gratuitos limitados y opciones de pago con más funciones.
 
 ## 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
 
