@@ -278,7 +278,7 @@ New Relic es otra plataforma SaaS de observabilidad muy popular en grandes organ
 
 * Desventajas: puede ser costoso a gran escala, menos personalizable que soluciones open source, consumo de recursos del agente en aplicaciones críticas.
 
-# 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
+# 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. "Se puede expandir, modificarlo como gustes"
 
 Respuesta formal:
 
@@ -292,7 +292,7 @@ Cuando algo no funciona en una aplicación hecha de microservicios:
 Con esa información, los equipos pueden resolver el problema mucho más rápido y evitar que se repita.
 
 
-## 5. Configuración de alertas y dashboards. 
+## 5. Configuración de alertas y dashboards. "Se debe cambiar esto, simulación "
  * Prueba de Concepto (PoC): 
  * Configurar un dashboard de Grafana para monitorear un sistema de microservicios
 
