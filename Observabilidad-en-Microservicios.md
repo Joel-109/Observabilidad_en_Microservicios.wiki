@@ -43,42 +43,51 @@ Correlacionan y examinan los datos de múltiples fuentes para proporcionar insig
 
 ### ¿Por qué es clave en sistemas distribuidos?
 
+En primer lugar, Los sistemas distribuidos constan de múltiples dispositivos o nodos interconectados que trabajan en colaboración para realizar tareas complejas. Se utilizan en aplicaciones como comercio electrónico, renderizado de video y computación científica, ya que ofrecen escalabilidad, tolerancia a fallas y velocidad.
 
-Los sistemas distribuidos, como los que usan arquitecturas de microservicios, presentan características que los hacen complejos de gestionar:
+En este contexto, los sistemas distribuidos que usan arquitecturas de microservicios, presentan características que los hacen complejos de gestionar:
 
-* Múltiples componentes independientes
+1. Múltiples componentes independientes
 
-Cada microservicio funciona de manera autónoma, pero colabora con otros. Esto dificulta entender el sistema en conjunto.
+* Cada microservicio funciona de manera autónoma, pero colabora con otros. Esto dificulta entender el sistema en conjunto.
 
-La observabilidad permite tener una visión unificada del estado de toda la arquitectura.
+* La observabilidad permite tener una visión unificada del estado de toda la arquitectura.
 
-* Comunicación en red
+2. Comunicación en red
 
-Las fallas no siempre se deben al código: pueden ser por latencia en la red, errores en APIs o pérdida de mensajes.
+* Las fallas no siempre se deben al código: pueden ser por latencia en la red, errores en APIs o pérdida de mensajes.
 
-Con trazabilidad (traces), se puede seguir el recorrido de cada petición y localizar dónde se produce la degradación.
+* Con trazabilidad (traces), se puede seguir el recorrido de cada petición y localizar dónde se produce la degradación.
 
-* Escalabilidad y elasticidad
+3. Escalabilidad y elasticidad
 
-Los sistemas distribuidos escalan dinámicamente (contenedores que suben o bajan según demanda).
+* Los sistemas distribuidos escalan dinámicamente (contenedores que suben o bajan según demanda).
 
-La observabilidad asegura que este escalamiento no afecte la disponibilidad ni los acuerdos de nivel de servicio (SLA/SLO).
+* La observabilidad asegura que este escalamiento no afecte la disponibilidad ni los acuerdos de nivel de servicio (SLA/SLO).
 
-* Alta variabilidad de fallos
+4. Alta variabilidad de fallos
 
-Un error puede provenir de un solo microservicio y propagarse.
+* Un error puede provenir de un solo microservicio y propagarse.
 
-Con observabilidad, los equipos detectan fallos ocultos antes de que impacten a los usuarios finales.
+* Con observabilidad, los equipos detectan fallos ocultos antes de que impacten a los usuarios finales.
 
-*Entornos dinámicos en la nube
+5. Entornos dinámicos en la nube
 
-En Kubernetes, Docker o servicios serverless, los contenedores aparecen y desaparecen constantemente.
+* En Kubernetes, Docker o servicios serverless, los contenedores aparecen y desaparecen constantemente.
 
-Sin observabilidad, resulta casi imposible diagnosticar problemas en tiempo real.
+* Sin observabilidad, resulta casi imposible diagnosticar problemas en tiempo real.
+
+# 2. Diferencia entre monitoreo, logging y trazabilidad.
+
+
+
 
 
 ### Referencias :D
 
 ¿Qué es la observabilidad?  noviembre de 2024 :https://www.ibm.com/mx-es/think/topics/observability 
+
+¿Qué son los sistemas distribuidos? s.f splunk https://www.splunk.com/en_us/blog/learn/distributed-systems.html
+
 
 
