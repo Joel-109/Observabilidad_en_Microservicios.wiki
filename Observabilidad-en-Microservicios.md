@@ -7,7 +7,7 @@ Hecho por:
 * Joel Alba 
 * Camilo Otalora
 
-# 1. ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
+## 1. ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
 
 La palabra de "observabilidad" se define, según IBM, como la capacidad de comprender el estado interno de un sistema complejo basándose únicamente en el conocimiento de sus salidas externas, es decir, en su telemetría.
 
@@ -79,7 +79,7 @@ A continuación, se destacan los principales retos de los sistemas distribuidos 
 
 * Sin observabilidad, resulta casi imposible diagnosticar problemas en tiempo real.
 
-# 2. Diferencia entre monitoreo, logging y trazabilidad.
+## 2. Diferencia entre monitoreo, logging y trazabilidad.
 
 El monitoreo o métricas representan información agregable sobre el sistema. Son datos que permiten construir contadores o histogramas en un rango temporal, incluso en tiempo real. Su principal valor es mostrar qué ocurrió y cuándo ocurrió algo en el sistema, por ejemplo, el número de peticiones procesadas en un minuto o el porcentaje de errores en un servicio. Sin embargo, las métricas no suelen ofrecer un contexto detallado sobre el porqué de los problemas, ya que su alcance está más orientado a la visión general del comportamiento.
 
@@ -88,7 +88,7 @@ Por otro lado, el logging se enfoca en capturar eventos discretos acompañados d
 Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una request. Una request es una transacción que atraviesa distintos sistemas desde su inicio hasta su fin. El tracing permite seguir esa petición a lo largo de múltiples microservicios, dividiendo su recorrido en spans que representan cada salto entre componentes. Gracias a esto, se obtiene una visión clara de cómo viaja la petición, cuánto tarda en cada paso y dónde pueden estar los cuellos de botella. Esta técnica es especialmente útil para estudiar problemas de rendimiento y depurar errores en sistemas distribuidos.
 
 
-# 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
+## 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
 
 Respuesta formal:
 * Prometheus: Plataforma de monitoreo y recolección de métricas diseñada para sistemas distribuidos.
@@ -101,7 +101,7 @@ Explicación didáctica:
 * Jaeger → Te muestra el “mapa” de una petición y por dónde pasó, para ver dónde se retrasó o falló.
 
 
-# 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
+## 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
 
 Respuesta formal:
 
@@ -115,7 +115,7 @@ Cuando algo no funciona en una aplicación hecha de microservicios:
 Con esa información, los equipos pueden resolver el problema mucho más rápido y evitar que se repita.
 
 
-# 5. Configuración de alertas y dashboards. 
+## 5. Configuración de alertas y dashboards. 
  * Prueba de Concepto (PoC): 
  * Configurar un dashboard de Grafana para monitorear un sistema de microservicios
 
@@ -131,7 +131,7 @@ Explicación didáctica:
 
 
 
-# 6. Referencias :D
+## 6. Referencias :D
 
 ¿Qué es la observabilidad?  noviembre de 2024 :https://www.ibm.com/mx-es/think/topics/observability 
 
