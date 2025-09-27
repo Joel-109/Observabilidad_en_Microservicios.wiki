@@ -122,9 +122,9 @@ Por otro lado, el logging se enfoca en capturar eventos discretos acompañados d
 Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una request. Una request es una transacción que atraviesa distintos sistemas desde su inicio hasta su fin. El tracing permite seguir esa petición a lo largo de múltiples microservicios, dividiendo su recorrido en spans que representan cada salto entre componentes. Gracias a esto, se obtiene una visión clara de cómo viaja la petición, cuánto tarda en cada paso y dónde pueden estar los cuellos de botella. Esta técnica es especialmente útil para estudiar problemas de rendimiento y depurar errores en sistemas distribuidos.
 
 
-## 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
+# 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
 
-### Prometheus:
+## Prometheus:
 Prometheus es una herramienta de código abierto creada por SoundCloud y hoy parte de la Cloud Native Computing Foundation (CNCF). Se especializa en recolectar y almacenar métricas en forma de series temporales (ejemplo: uso de CPU en un minuto, número de peticiones por segundo). Usa su propio lenguaje de consultas, PromQL, lo que lo hace muy flexible.
 
 ### ¿Cuándo se usa?
