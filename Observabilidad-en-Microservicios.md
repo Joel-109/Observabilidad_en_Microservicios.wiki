@@ -97,7 +97,18 @@ Respuesta formal:
 * Jaeger: Sistema de trazabilidad distribuida que permite seguir el ciclo de vida de las peticiones en arquitecturas de microservicios.
 
 Explicación didáctica:
-* Prometheus → Es como el que toma los signos vitales del sistema y los guarda en números (métricas).
+* Prometheus:
+
+*Es un sistema de monitoreo y recolección de métricas de código abierto desarrollado por SoundCloud.
+
+*Está optimizado para almacenar series temporales (datos que cambian con el tiempo, como CPU, latencia o tráfico de red).
+
+*Usa un lenguaje propio llamado PromQL para consultar métricas.
+
+*Se utiliza especialmente en entornos cloud-native y microservicios (ejemplo: Kubernetes).
+
+*Es gratuito y tiene una comunidad activa.
+Prometheus es un sistema de monitoreo y recolección de métricas de código abierto desarrollado originalmente por SoundCloud. Está diseñado para manejar series temporales, lo que lo hace ideal para medir datos que cambian con el tiempo, como el consumo de CPU, la latencia o el tráfico de red. Su lenguaje de consultas, PromQL, permite explorar y filtrar métricas de manera flexible, y se utiliza principalmente en entornos cloud-native y microservicios, como Kubernetes. Es gratuito y cuenta con una comunidad muy activa, lo que lo convierte en uno de los estándares más utilizados para el monitoreo moderno.
 * Grafana → Convierte esos números en gráficos fáciles de entender, con tableros visuales.
 * Jaeger → Te muestra el “mapa” de una petición y por dónde pasó, para ver dónde se retrasó o falló.
 
