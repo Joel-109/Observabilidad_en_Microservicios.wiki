@@ -7,31 +7,36 @@ Hecho por:
 * Joel Alba 
 * Camilo Otalora
 
+# 1. Introducción a la Observabilidad
 
-## 1. ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
+## 1.1 ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
 
-La palabra de "observabilidad" se define, según IBM, como la capacidad de comprender el estado interno de un sistema complejo basándose únicamente en el conocimiento de sus salidas externas, es decir, en su telemetría.
+La observabilidad se define, según IBM, como la capacidad de comprender el estado interno de un sistema complejo basándose únicamente en el conocimiento de sus salidas externas, es decir, en su telemetría.
 
-Este concepto, que originalmente proviene de la teoría del control en ingeniería, ha sido adaptado al ámbito de la tecnología. Hoy, la observabilidad es crucial para mantener la disponibilidad, el rendimiento y la seguridad de los sistemas de software modernos y de computación en la nube.
- 
-En esencia, la observabilidad es la capacidad de un sistema para exponer su información interna, lo que permite a los equipos entender su estado, rendimiento y comportamiento en tiempo real, facilitando la detección y resolución proactiva de problemas.
+Este concepto proviene de la teoría de control en ingeniería y ha sido adaptado al mundo tecnológico para garantizar la disponibilidad, el rendimiento y la seguridad de sistemas modernos en la nube.
 
-Su eficacia se basa en tres pilares fundamentales de telemetría:
+En esencia, la observabilidad es la capacidad de un sistema de exponer suficiente información interna para que los equipos puedan:
 
-1. Registros (Logs) <br>
-Son registros detallados e inmutables de cada evento que ocurre en el sistema. Se utilizan principalmente para depurar y solucionar problemas específicos, ya que proporcionan un contexto completo de lo sucedido en un momento exacto.
+* Conocer su estado, rendimiento y comportamiento en tiempo real.
 
-2. Rastreos (Traces)<br>
-Los rastros registran el “recorrido” de principio a fin de cada solicitud del usuario, desde la interfaz de usuario o la aplicación móvil, pasando por toda la arquitectura y de regreso al usuario.
+* Detectar y resolver problemas de manera proactiva.
 
-3. Métricas (Metrics)<br>
-Son medidas numéricas del rendimiento del sistema a lo largo del tiempo (como el uso de CPU, la latencia o la tasa de errores). Permiten monitorizar la salud general y las tendencias de rendimiento.
+* Tomar decisiones informadas sobre estabilidad y escalabilidad.
 
+Su eficacia se basa en tres pilares fundamentales de la observabilidad:
 
-¿Cómo funcionan las herramientas de observabilidad?
+1. Registros (Logs)
+Son registros detallados e inmutables de cada evento que ocurre en el sistema. Se utilizan principalmente para depurar y solucionar problemas específicos.
+
+2. Rastreos (Traces)
+Capturan el recorrido de principio a fin de cada solicitud a través de distintos componentes, permitiendo identificar cuellos de botella en la comunicación entre servicios.
+
+3. Métricas (Metrics)
+Son medidas numéricas del rendimiento del sistema en el tiempo (ej. CPU, memoria, latencia). Sirven para supervisar la salud general y detectar anomalías.
+
+## 1.2 ¿Cómo funcionan las herramientas de observabilidad?
 
 Las herramientas de observabilidad generalmente automatizan tres procesos clave para ayudar a las compañías a comprender sus pilas tecnológicas con mayor claridad:
-
 
 1. Recopilación de Datos<br>
 Es la base de la observabilidad. Las herramientas recopilan, agregan y centralizan de forma continua toda la telemetría del sistema (métricas, registros y rastreos), incluyendo datos de CPU, memoria, latencia, disponibilidad, etc.
@@ -42,7 +47,7 @@ Transforman los datos recopilados en visualizaciones accionables mediante panele
 3. Análisis<br>
 Correlacionan y examinan los datos de múltiples fuentes para proporcionar insights prácticos. A diferencia de las herramientas tradicionales (APM), el software de observabilidad moderno se centra en métricas de nivel de servicio (SLI/SLO) y utiliza inteligencia artificial para destacar la información relevante, separando las señales importantes del "ruido".
 
-### ¿Por qué es clave en sistemas distribuidos?
+## 1.3 ¿Por qué es clave en sistemas distribuidos?
 
 Los sistemas distribuidos están formados por múltiples nodos o dispositivos interconectados que cooperan para realizar tareas complejas. Gracias a esta colaboración, ofrecen escalabilidad, tolerancia a fallos y alto rendimiento, lo que los hace fundamentales en aplicaciones como el comercio electrónico, el renderizado de video y la computación científica.
 
@@ -79,6 +84,8 @@ A continuación, se destacan los principales retos de los sistemas distribuidos 
 * En Kubernetes, Docker o servicios serverless, los contenedores aparecen y desaparecen constantemente.
 
 * Sin observabilidad, resulta casi imposible diagnosticar problemas en tiempo real.
+
+
 
 ## 2. Diferencia entre monitoreo, logging y trazabilidad.
 
