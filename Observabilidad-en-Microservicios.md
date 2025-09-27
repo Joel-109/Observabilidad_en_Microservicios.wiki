@@ -139,7 +139,7 @@ La observabilidad moderna se fundamenta en tres tipos de señales o pilares que,
 
 ---
 
-### 📊 Comparación de las tres señales principales  
+###  Comparación de las tres señales principales  
 
 | Característica   | **Métricas**                              | **Logs**                                    | **Trazas**                                      |
 |------------------|-------------------------------------------|---------------------------------------------|------------------------------------------------|
@@ -186,7 +186,7 @@ Los modelos de madurez definen qué tan avanzado está un sistema en la práctic
 
 ---
 
-### 📊 Comparación de niveles de madurez  
+### Comparación de niveles de madurez  
 
 | **Nivel** | **Características principales**                       | **Limitaciones**                                   |
 |-----------|--------------------------------------------------------|---------------------------------------------------|
