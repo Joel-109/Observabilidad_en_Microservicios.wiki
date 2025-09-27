@@ -98,7 +98,7 @@ Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una reque
 
 ## 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
 
-# Prometheus:
+### Prometheus:
 
 * Es un sistema de monitoreo y recolección de métricas de código abierto desarrollado por SoundCloud.
 
@@ -110,7 +110,7 @@ Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una reque
 
 * Es gratuito y tiene una comunidad activa.
 
-# Grafana:
+### Grafana:
 
  * Es una herramienta de visualización de datos de código abierto.
 
@@ -120,7 +120,7 @@ Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una reque
 
  * Tiene versión gratuita y una versión comercial (Grafana Cloud) con funciones avanzadas y soporte empresarial.
 
-# Jaeger:
+### Jaeger:
 
  * Es un sistema de tracing distribuido de código abierto creado por Uber.
 
@@ -132,10 +132,10 @@ Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una reque
 
  * Es gratuito y de código abierto.
 
-# Alternativas y complementos
+## Alternativas y complementos
 Además de estas herramientas, existen otras muy usadas en observabilidad:
 
-** ELK Stack (Elasticsearch, Logstash, Kibana):
+### ELK Stack (Elasticsearch, Logstash, Kibana):
 
  * Conjunto de herramientas de código abierto enfocado en gestión de logs.
 
@@ -143,7 +143,7 @@ Además de estas herramientas, existen otras muy usadas en observabilidad:
 
  * Es popular para analizar grandes volúmenes de registros.
 
-* OpenTelemetry:
+### OpenTelemetry:
 
  * Proyecto de código abierto que define estándares para recolectar métricas, logs y trazas.
 
@@ -151,7 +151,7 @@ Además de estas herramientas, existen otras muy usadas en observabilidad:
 
  * Su ventaja es que evita quedar atado a una sola solución.
 
-* Datadog:
+### Datadog:
 
  * Plataforma comercial que ofrece monitoreo, logging, tracing y seguridad en un mismo servicio.
 
@@ -159,7 +159,7 @@ Además de estas herramientas, existen otras muy usadas en observabilidad:
 
  * Es de pago, aunque tiene pruebas gratuitas.
 
-* New Relic:
+### New Relic:
 
  * Servicio comercial muy usado para Application Performance Monitoring (APM).
 
