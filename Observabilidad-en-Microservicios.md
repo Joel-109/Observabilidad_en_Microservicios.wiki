@@ -85,9 +85,37 @@ A continuación, se destacan los principales retos de los sistemas distribuidos 
 
 * Sin observabilidad, resulta casi imposible diagnosticar problemas en tiempo real.
 
+1.5 Conceptos importantes resiliencia, disponibilidad y observabilidad en microservicios
 
+En arquitecturas basadas en microservicios, los conceptos de resiliencia, disponibilidad y observabilidad están profundamente interconectados. Cada uno cumple un rol diferente, pero en conjunto aseguran que los sistemas distribuidos funcionen de manera confiable:
 
-## 2. Diferencia entre monitoreo, logging y trazabilidad.
+Disponibilidad
+
+* Es la capacidad de que un servicio esté operativo y accesible en todo momento.
+
+* Ejemplo: un sistema de pagos en línea debe garantizar un 99.9% de disponibilidad.
+
+* Relación: sin observabilidad, resulta imposible medir en tiempo real si se cumple este nivel de servicio (SLA/SLO).
+
+Resiliencia
+
+* Es la habilidad del sistema para resistir fallos y recuperarse rápidamente sin interrumpir la experiencia del usuario.
+
+* Ejemplo: si un microservicio de inventario falla, otros componentes pueden seguir funcionando mediante reintentos o balanceo de carga.
+
+* Relación: la resiliencia depende de la observabilidad para detectar en qué punto exacto ocurre la falla y activar mecanismos de recuperación (circuit breakers, failover, etc.).
+
+Observabilidad
+
+* Actúa como el sistema nervioso central que conecta disponibilidad y resiliencia.
+
+* Permite descubrir degradaciones, localizar la raíz de los fallos y validar si las estrategias de recuperación realmente funcionan.
+
+* Ejemplo: el tracing muestra si un error en la base de datos impacta a la API de usuarios o si un aumento de latencia proviene de la red.
+
+# 2 Principios Fundamentales de Observabilidad
+
+## 2.1 Diferencia entre monitoreo, logging y trazabilidad.
 
 El monitoreo o métricas representan información agregable sobre el sistema. Son datos que permiten construir contadores o histogramas en un rango temporal, incluso en tiempo real. Su principal valor es mostrar qué ocurrió y cuándo ocurrió algo en el sistema, por ejemplo, el número de peticiones procesadas en un minuto o el porcentaje de errores en un servicio. Sin embargo, las métricas no suelen ofrecer un contexto detallado sobre el porqué de los problemas, ya que su alcance está más orientado a la visión general del comportamiento.
 
