@@ -279,10 +279,9 @@ Jaeger es una herramienta de trazabilidad distribuida creada por Uber y hoy part
 * Requiere instrumentar las aplicaciones, lo que puede aumentar complejidad.
 
 ## Alternativas y complementos
-
 Además de Prometheus, Grafana y Jaeger, existen otras herramientas muy usadas que complementan la observabilidad:
 
-**Herramientas: ELK Stack (Elasticsearch, Logstash, Kibana)**
+**ELK Stack (Elasticsearch, Logstash, Kibana)**
 
 * Descripción: Conjunto de herramientas para gestión y análisis de logs. Elasticsearch almacena, Logstash procesa y Kibana visualiza.
 
