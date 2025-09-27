@@ -7,6 +7,7 @@ Hecho por:
 * Joel Alba 
 * Camilo Otalora
 
+
 ## 1. ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
 
 La palabra de "observabilidad" se define, según IBM, como la capacidad de comprender el estado interno de un sistema complejo basándose únicamente en el conocimiento de sus salidas externas, es decir, en su telemetría.
