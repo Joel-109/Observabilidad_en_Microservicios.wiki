@@ -9,7 +9,7 @@ Hecho por:
 
 # 1. Introducción a la Observabilidad
 
-## 1.1 ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
+### 1.1 ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
 
 La observabilidad se define, según IBM, como la capacidad de comprender el estado interno de un sistema complejo basándose únicamente en el conocimiento de sus salidas externas, es decir, en su telemetría.
 
@@ -34,7 +34,7 @@ Capturan el recorrido de principio a fin de cada solicitud a través de distinto
 3. Métricas (Metrics)
 Son medidas numéricas del rendimiento del sistema en el tiempo (ej. CPU, memoria, latencia). Sirven para supervisar la salud general y detectar anomalías.
 
-## 1.2 ¿Cómo funcionan las herramientas de observabilidad?
+### 1.2 ¿Cómo funcionan las herramientas de observabilidad?
 
 Las herramientas de observabilidad generalmente automatizan tres procesos clave para ayudar a las compañías a comprender sus pilas tecnológicas con mayor claridad:
 
@@ -47,7 +47,7 @@ Transforman los datos recopilados en visualizaciones accionables mediante panele
 3. Análisis<br>
 Correlacionan y examinan los datos de múltiples fuentes para proporcionar insights prácticos. A diferencia de las herramientas tradicionales (APM), el software de observabilidad moderno se centra en métricas de nivel de servicio (SLI/SLO) y utiliza inteligencia artificial para destacar la información relevante, separando las señales importantes del "ruido".
 
-## 1.3 ¿Por qué es clave en sistemas distribuidos?
+### 1.3 ¿Por qué es clave en sistemas distribuidos?
 
 Los sistemas distribuidos están formados por múltiples nodos o dispositivos interconectados que cooperan para realizar tareas complejas. Gracias a esta colaboración, ofrecen escalabilidad, tolerancia a fallos y alto rendimiento, lo que los hace fundamentales en aplicaciones como el comercio electrónico, el renderizado de video y la computación científica.
 
@@ -85,7 +85,7 @@ A continuación, se destacan los principales retos de los sistemas distribuidos 
 
 * Sin observabilidad, resulta casi imposible diagnosticar problemas en tiempo real.
 
-## 1.4 Conceptos importantes resiliencia, disponibilidad y observabilidad en microservicios
+### 1.4 Conceptos importantes resiliencia, disponibilidad y observabilidad en microservicios
 
 En arquitecturas basadas en microservicios, los conceptos de resiliencia, disponibilidad y observabilidad están profundamente interconectados. Cada uno cumple un rol diferente, pero en conjunto aseguran que los sistemas distribuidos funcionen de manera confiable:
 
@@ -115,7 +115,7 @@ Observabilidad
 
 # 2. Principios Fundamentales de Observabilidad
 
-## 2.1 Diferencia entre monitoreo, logging y trazabilidad.
+#### 2.1 Diferencia entre monitoreo, logging y trazabilidad.
 
 El monitoreo o métricas representan información agregable sobre el sistema. Son datos que permiten construir contadores o histogramas en un rango temporal, incluso en tiempo real. Su principal valor es mostrar qué ocurrió y cuándo ocurrió algo en el sistema, por ejemplo, el número de peticiones procesadas en un minuto o el porcentaje de errores en un servicio. Sin embargo, las métricas no suelen ofrecer un contexto detallado sobre el porqué de los problemas, ya que su alcance está más orientado a la visión general del comportamiento.
 
