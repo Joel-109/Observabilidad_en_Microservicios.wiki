@@ -314,6 +314,34 @@ Explicación didáctica:
 
 [3] Cougil, R. (2019, 11 de noviembre). Software, observabilidad: logs, métricas y trazabilidad. Medium. https://medium.com/@rcougil/software-observabilidad-logs-m%C3%A9tricas-y-trazabilidad-d5bcca56608d
 
+
+Wikipedia – Prometheus (software). Explica el origen de Prometheus, su incorporación a la CNCF y sus características principales.
+[https://en.wikipedia.org/wiki/Prometheus_(software)](https://en.wikipedia.org/wiki/Prometheus_(software)?utm_source=chatgpt.com)
+
+Medium – Pros and Cons of Prometheus. Describe ventajas como la integración con Kubernetes y desventajas como el almacenamiento a corto plazo.
+https://medium.com/@dogabudak/pros-and-cons-of-prometheus-b04ab3afcbf7
+
+Medium – Prometheus: A Powerful Monitoring Solution. Análisis sobre la flexibilidad de PromQL y casos de uso comunes.
+https://medium.com/@b0ld8/prometheus-a-powerful-monitoring-solution-pros-cons-ed8f193939ad
+
+Dynatrace Blog – What is Prometheus?. Discute cómo funciona Prometheus y sus limitaciones en grandes entornos.
+[https://www.dynatrace.com/news/blog/what-is-prometheus/](https://www.dynatrace.com/news/blog/what-is-prometheus/?utm_source=chatgpt.com)
+
+SigNoz – What Are The Benefits of Prometheus?. Expone beneficios clave como el descubrimiento de servicios y la gran comunidad de soporte.
+[https://signoz.io/guides/what-are-the-benefits-of-prometheus/](https://signoz.io/guides/what-are-the-benefits-of-prometheus/?utm_source=chatgpt.com)
+
+MetricFire Blog – Prometheus vs. ELK. Comparación de Prometheus con ELK Stack, ventajas y limitaciones de cada enfoque.
+[https://www.metricfire.com/blog/prometheus-vs-elk/](https://www.metricfire.com/blog/prometheus-vs-elk/?utm_source=chatgpt.com)
+
+Last9 Blog – OpenTelemetry vs. ELK. Explicación sobre diferencias, ventajas y casos de uso entre ambas tecnologías.
+[https://last9.io/blog/opentelemetry-vs-elk/](https://last9.io/blog/opentelemetry-vs-elk/?utm_source=chatgpt.com)
+
+Medium (Cloud Native Daily) – Harnessing OpenTelemetry with Jaeger, ELK and Prometheus. Describe cómo OpenTelemetry se integra con Jaeger, Prometheus y ELK.
+[https://medium.com/cloud-native-daily/harnessing-opentelemetry-with-jaeger-elk-and-prometheus-e06360de831a](https://medium.com/cloud-native-daily/harnessing-opentelemetry-with-jaeger-elk-and-prometheus-e06360de831a?utm_source=chatgpt.com)
+
+Grafana Labs – Jaeger Data Source. Documentación oficial de cómo Grafana integra Jaeger para trazabilidad.
+[https://grafana.com/docs/grafana/latest/datasources/jaeger/](https://grafana.com/docs/grafana/latest/datasources/jaeger/?utm_source=chatgpt.com)
+---
 Wikipedia – Prometheus (software).(https://en.wikipedia.org/wiki/Prometheus_%28software%29)
 
 Medium – Pros and Cons of Prometheus. (https://medium.com/%40dogabudak/pros-and-cons-of-prometheus-b04ab3afcbf7)
