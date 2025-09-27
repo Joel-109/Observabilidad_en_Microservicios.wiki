@@ -9,7 +9,7 @@ Hecho por:
 
 # 1. Introducción a la Observabilidad
 
-### 1.1 ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
+## 1.1 ¿Qué es la observabilidad y por qué es clave en sistemas distribuidos? 
 
 La observabilidad se define, según IBM, como la capacidad de comprender el estado interno de un sistema complejo basándose únicamente en el conocimiento de sus salidas externas, es decir, en su telemetría.
 
@@ -32,7 +32,7 @@ Capturan el recorrido de principio a fin de cada solicitud a través de distinto
 * Métricas (Metrics)
 Son medidas numéricas del rendimiento del sistema en el tiempo (ej. CPU, memoria, latencia). Sirven para supervisar la salud general y detectar anomalías.
 
-### 1.2 ¿Cómo funcionan las herramientas de observabilidad?
+## 1.2 ¿Cómo funcionan las herramientas de observabilidad?
 
 Las herramientas de observabilidad generalmente automatizan tres procesos clave para ayudar a las compañías a comprender sus pilas tecnológicas con mayor claridad:
 
