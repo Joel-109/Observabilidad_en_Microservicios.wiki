@@ -36,13 +36,14 @@ Son medidas numéricas del rendimiento del sistema en el tiempo (ej. CPU, memori
 
 Las herramientas de observabilidad generalmente automatizan tres procesos clave para ayudar a las compañías a comprender sus pilas tecnológicas con mayor claridad:
 
-### Recopilación de Datos<br>
+**Recopilación de Datos<br>**
+
 Es la base de la observabilidad. Las herramientas recopilan, agregan y centralizan de forma continua toda la telemetría del sistema (métricas, registros y rastreos), incluyendo datos de CPU, memoria, latencia, disponibilidad, etc.
 
-### Monitorización<br>
+**Monitorización<br>**
 Transforman los datos recopilados en visualizaciones accionables mediante paneles de control. Estos permiten supervisar el estado de aplicaciones, servicios y objetivos empresariales en tiempo real, utilizando herramientas como mapas de dependencias para entender las relaciones entre componentes.
 
-### Análisis<br>
+**Análisis<br>**
 Correlacionan y examinan los datos de múltiples fuentes para proporcionar insights prácticos. A diferencia de las herramientas tradicionales (APM), el software de observabilidad moderno se centra en métricas de nivel de servicio (SLI/SLO) y utiliza inteligencia artificial para destacar la información relevante, separando las señales importantes del "ruido".
 
 ## 1.3 ¿Por qué es clave en sistemas distribuidos?
@@ -53,31 +54,31 @@ Dentro de este panorama, las arquitecturas basadas en microservicios se han vuel
 
 A continuación, se destacan los principales retos de los sistemas distribuidos y cómo la observabilidad ayuda a enfrentarlos:
 
-### Múltiples componentes independientes
+**Múltiples componentes independientes**
 
 * Cada microservicio funciona de manera autónoma, pero colabora con otros. Esto dificulta entender el sistema en conjunto.
 
 * La observabilidad permite tener una visión unificada del estado de toda la arquitectura.
 
-### Comunicación en red
+**Comunicación en red**
 
 * Las fallas no siempre se deben al código: pueden ser por latencia en la red, errores en APIs o pérdida de mensajes.
 
 * Con trazabilidad (traces), se puede seguir el recorrido de cada petición y localizar dónde se produce la degradación.
 
-### Escalabilidad y elasticidad
+**Escalabilidad y elasticidad**
 
 * Los sistemas distribuidos escalan dinámicamente (contenedores que suben o bajan según demanda).
 
 * La observabilidad asegura que este escalamiento no afecte la disponibilidad ni los acuerdos de nivel de servicio (SLA/SLO).
 
-### Alta variabilidad de fallos
+**Alta variabilidad de fallos**
 
 * Un error puede provenir de un solo microservicio y propagarse.
 
 * Con observabilidad, los equipos detectan fallos ocultos antes de que impacten a los usuarios finales.
 
-### Entornos dinámicos en la nube
+**Entornos dinámicos en la nube**
 
 * En Kubernetes, Docker o servicios serverless, los contenedores aparecen y desaparecen constantemente.
 
@@ -87,7 +88,7 @@ A continuación, se destacan los principales retos de los sistemas distribuidos 
 
 En arquitecturas basadas en microservicios, los conceptos de resiliencia, disponibilidad y observabilidad están profundamente interconectados. Cada uno cumple un rol diferente, pero en conjunto aseguran que los sistemas distribuidos funcionen de manera confiable:
 
-### Disponibilidad
+**Disponibilidad**
 
 * Es la capacidad de que un servicio esté operativo y accesible en todo momento.
 
@@ -95,7 +96,7 @@ En arquitecturas basadas en microservicios, los conceptos de resiliencia, dispon
 
 * Relación: sin observabilidad, resulta imposible medir en tiempo real si se cumple este nivel de servicio (SLA/SLO).
 
-### Resiliencia
+**Resiliencia**
 
 * Es la habilidad del sistema para resistir fallos y recuperarse rápidamente sin interrumpir la experiencia del usuario.
 
@@ -103,7 +104,7 @@ En arquitecturas basadas en microservicios, los conceptos de resiliencia, dispon
 
 * Relación: la resiliencia depende de la observabilidad para detectar en qué punto exacto ocurre la falla y activar mecanismos de recuperación (circuit breakers, failover, etc.).
 
-### Observabilidad
+**Observabilidad**
 
 * Actúa como el sistema nervioso central que conecta disponibilidad y resiliencia.
 
