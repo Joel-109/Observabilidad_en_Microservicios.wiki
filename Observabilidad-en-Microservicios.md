@@ -189,15 +189,8 @@ Los modelos de madurez definen qué tan avanzado está un sistema en la práctic
 # 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
 
 ## Prometheus:
-Prometheus es una herramienta de código abierto creada por SoundCloud y hoy parte de la Cloud Native Computing Foundation (CNCF). Se especializa en recolectar y almacenar métricas en forma de series temporales (ejemplo: uso de CPU en un minuto, número de peticiones por segundo). Usa su propio lenguaje de consultas, PromQL, lo que lo hace muy flexible.
 
-**¿Cuándo se usa?**
-
-* Para monitorear infraestructura, servicios y aplicaciones en tiempo real.
-
-* En entornos con Kubernetes y microservicios.
-
-* Cuando necesitas detectar patrones o anomalías a través de métricas numéricas.
+Prometheus es una herramienta de código abierto creada por SoundCloud y actualmente parte de la Cloud Native Computing Foundation (CNCF). Se especializa en recolectar y almacenar métricas en forma de series temporales, como el uso de CPU en un minuto o el número de peticiones por segundo, y utiliza su propio lenguaje de consultas, PromQL, que le da gran flexibilidad. Se emplea principalmente para monitorear infraestructura, servicios y aplicaciones en tiempo real, especialmente en entornos con Kubernetes y microservicios, así como para detectar patrones o anomalías a través de métricas numéricas.
 
 **Ventajas:**
 
@@ -216,15 +209,8 @@ Prometheus es una herramienta de código abierto creada por SoundCloud y hoy par
 * Puede requerir configuración compleja en sistemas grandes.
 
 ## Grafana:
-Grafana es una plataforma de visualización de datos que se integra con múltiples fuentes (Prometheus, MySQL, ElasticSearch, InfluxDB, etc.). Permite crear dashboards interactivos donde las métricas se presentan en gráficos, tablas o alertas visuales.
 
-**¿Cuándo se usa?**
-
-* Para tener una vista centralizada y en tiempo real del estado de un sistema.
-
-* Para mostrar información a equipos de operaciones o gerencia de forma clara.
-
-* En proyectos donde se necesita identificar patrones visualmente.
+Grafana es una plataforma de visualización de datos que se integra con múltiples fuentes como Prometheus, MySQL, ElasticSearch o InfluxDB, y permite crear dashboards interactivos donde las métricas se muestran en gráficos, tablas o alertas visuales. Se utiliza para tener una vista centralizada y en tiempo real del estado de un sistema, mostrar información de forma clara a equipos de operaciones o gerencia, y en proyectos donde es necesario identificar patrones de manera visual.
 
 **Ventajas:**
 
@@ -242,15 +228,7 @@ Grafana es una plataforma de visualización de datos que se integra con múltipl
 
 ## Jaeger:
 
-Jaeger es una herramienta de trazabilidad distribuida creada por Uber y hoy parte de la CNCF. Permite seguir el recorrido de una petición a través de distintos microservicios, mostrando dónde se producen retrasos o errores. Es muy útil en arquitecturas complejas donde los problemas no se detectan fácilmente con solo métricas o logs.
-
-**¿Cuándo se usa?**
-
-* Para diagnosticar problemas de rendimiento en microservicios.
-
-* Para detectar cuellos de botella en flujos de datos.
-
-* En entornos con Kubernetes, Istio y OpenTelemetry.
+Jaeger es una herramienta de trazabilidad distribuida creada por Uber y actualmente parte de la CNCF. Permite seguir el recorrido de una petición a través de distintos microservicios, identificando dónde se producen retrasos o errores, lo que la hace especialmente útil en arquitecturas complejas donde los problemas no se detectan fácilmente con solo métricas o logs. Se utiliza para diagnosticar problemas de rendimiento en microservicios, detectar cuellos de botella en flujos de datos y en entornos que emplean Kubernetes, Istio y OpenTelemetry.
 
 **Ventajas:**
 
