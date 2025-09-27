@@ -112,30 +112,30 @@ Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una reque
 
 # Grafana:
 
-* Es una herramienta de visualización de datos de código abierto.
+ * Es una herramienta de visualización de datos de código abierto.
 
-* Permite crear dashboards interactivos conectando diferentes fuentes (Prometheus, MySQL, ElasticSearch, etc.).
+ * Permite crear dashboards interactivos conectando diferentes fuentes (Prometheus, MySQL, ElasticSearch, etc.).
 
-* Se utiliza para centralizar la información en gráficos fáciles de interpretar.
+ * Se utiliza para centralizar la información en gráficos fáciles de interpretar.
 
-* Tiene versión gratuita y una versión comercial (Grafana Cloud) con funciones avanzadas y soporte empresarial.
+ * Tiene versión gratuita y una versión comercial (Grafana Cloud) con funciones avanzadas y soporte empresarial.
 
 # Jaeger:
 
-* Es un sistema de tracing distribuido de código abierto creado por Uber.
+ * Es un sistema de tracing distribuido de código abierto creado por Uber.
 
-* Permite seguir el recorrido de una petición en arquitecturas complejas de microservicios.
+ * Permite seguir el recorrido de una petición en arquitecturas complejas de microservicios.
 
-* Ayuda a identificar cuellos de botella, latencia excesiva o fallos en servicios específicos.
+ * Ayuda a identificar cuellos de botella, latencia excesiva o fallos en servicios específicos.
 
-* Es muy utilizado junto con Kubernetes, Istio y OpenTelemetry.
+ * Es muy utilizado junto con Kubernetes, Istio y OpenTelemetry.
 
-* Es gratuito y de código abierto.
+ * Es gratuito y de código abierto.
 
 # Alternativas y complementos
 Además de estas herramientas, existen otras muy usadas en observabilidad:
 
-* ELK Stack (Elasticsearch, Logstash, Kibana):
+** ELK Stack (Elasticsearch, Logstash, Kibana):
 
  * Conjunto de herramientas de código abierto enfocado en gestión de logs.
 
