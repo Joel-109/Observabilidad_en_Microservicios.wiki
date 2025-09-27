@@ -24,14 +24,12 @@ En esencia, la observabilidad es la capacidad de un sistema de exponer suficient
 * Tomar decisiones informadas sobre estabilidad y escalabilidad.
 
 Su eficacia se basa en tres pilares fundamentales de la observabilidad:
-
-1. Registros (Logs)
+* Registros (Logs)
 Son registros detallados e inmutables de cada evento que ocurre en el sistema. Se utilizan principalmente para depurar y solucionar problemas específicos.
-
-2. Rastreos (Traces)
+* Rastreos (Traces)
 Capturan el recorrido de principio a fin de cada solicitud a través de distintos componentes, permitiendo identificar cuellos de botella en la comunicación entre servicios.
 
-3. Métricas (Metrics)
+* Métricas (Metrics)
 Son medidas numéricas del rendimiento del sistema en el tiempo (ej. CPU, memoria, latencia). Sirven para supervisar la salud general y detectar anomalías.
 
 ### 1.2 ¿Cómo funcionan las herramientas de observabilidad?
@@ -127,73 +125,116 @@ Finalmente, la trazabilidad (tracing) se centra en el ciclo de vida de una reque
 ## 3. Herramientas populares: Prometheus (métricas), Grafana (visualización), Jaeger (tracing). 
 
 ### Prometheus:
+Prometheus es una herramienta de código abierto creada por SoundCloud y hoy parte de la Cloud Native Computing Foundation (CNCF). Se especializa en recolectar y almacenar métricas en forma de series temporales (ejemplo: uso de CPU en un minuto, número de peticiones por segundo). Usa su propio lenguaje de consultas, PromQL, lo que lo hace muy flexible.
 
-* Es un sistema de monitoreo y recolección de métricas de código abierto desarrollado por SoundCloud.
+### ¿Cuándo se usa?
 
-* Está optimizado para almacenar series temporales (datos que cambian con el tiempo, como CPU, latencia o tráfico de red).
+* Para monitorear infraestructura, servicios y aplicaciones en tiempo real.
 
-* Usa un lenguaje propio llamado PromQL para consultar métricas.
+* En entornos con Kubernetes y microservicios.
 
-* Se utiliza especialmente en entornos cloud-native y microservicios (ejemplo: Kubernetes).
+* Cuando necesitas detectar patrones o anomalías a través de métricas numéricas.
 
-* Es gratuito y tiene una comunidad activa.
+### Ventajas:
 
-### Grafana:
+* Gratuito y de código abierto.
 
- * Es una herramienta de visualización de datos de código abierto.
+* Muy popular en arquitecturas cloud-native.
 
- * Permite crear dashboards interactivos conectando diferentes fuentes (Prometheus, MySQL, ElasticSearch, etc.).
+* Amplia integración con otras herramientas (Grafana, Alertmanager).
 
- * Se utiliza para centralizar la información en gráficos fáciles de interpretar.
+### Desventajas:
 
- * Tiene versión gratuita y una versión comercial (Grafana Cloud) con funciones avanzadas y soporte empresarial.
+* El almacenamiento de datos históricos es limitado.
 
-### Jaeger:
+* No es ideal para logs ni para trazabilidad.
 
- * Es un sistema de tracing distribuido de código abierto creado por Uber.
+* Puede requerir configuración compleja en sistemas grandes.
+## Grafana:
+Grafana es una plataforma de visualización de datos que se integra con múltiples fuentes (Prometheus, MySQL, ElasticSearch, InfluxDB, etc.). Permite crear dashboards interactivos donde las métricas se presentan en gráficos, tablas o alertas visuales.
 
- * Permite seguir el recorrido de una petición en arquitecturas complejas de microservicios.
+### ¿Cuándo se usa?
 
- * Ayuda a identificar cuellos de botella, latencia excesiva o fallos en servicios específicos.
+* Para tener una vista centralizada y en tiempo real del estado de un sistema.
 
- * Es muy utilizado junto con Kubernetes, Istio y OpenTelemetry.
+* Para mostrar información a equipos de operaciones o gerencia de forma clara.
 
- * Es gratuito y de código abierto.
+* En proyectos donde se necesita identificar patrones visualmente.
+
+### Ventajas:
+
+* Gratuito y de código abierto (con versión empresarial de pago).
+
+* Compatible con una gran variedad de fuentes de datos.
+
+* Dashboards personalizables y fáciles de compartir.
+
+### Desventajas:
+
+* Depende de otras herramientas para recolectar datos (no almacena métricas por sí sola).
+
+* Puede requerir curva de aprendizaje para configuraciones avanzadas.
+
+## Jaeger:
+
+Jaeger es una herramienta de trazabilidad distribuida creada por Uber y hoy parte de la CNCF. Permite seguir el recorrido de una petición a través de distintos microservicios, mostrando dónde se producen retrasos o errores. Es muy útil en arquitecturas complejas donde los problemas no se detectan fácilmente con solo métricas o logs.
+
+### ¿Cuándo se usa?
+
+* Para diagnosticar problemas de rendimiento en microservicios.
+
+* Para detectar cuellos de botella en flujos de datos.
+
+* En entornos con Kubernetes, Istio y OpenTelemetry.
+
+### Ventajas:
+
+* Gratuito y de código abierto.
+
+* Excelente para sistemas distribuidos con múltiples microservicios.
+
+* Se integra con Prometheus, Grafana y OpenTelemetry.
+
+### Desventajas:
+
+* No maneja métricas ni logs (solo trazabilidad).
+
+* Requiere instrumentar las aplicaciones, lo que puede aumentar complejidad.
 
 ## Alternativas y complementos
-Además de estas herramientas, existen otras muy usadas en observabilidad:
+Además de Prometheus, Grafana y Jaeger, existen otras herramientas muy usadas que complementan la observabilidad:
 
-### ELK Stack (Elasticsearch, Logstash, Kibana):
+### ELK Stack (Elasticsearch, Logstash, Kibana)
 
- * Conjunto de herramientas de código abierto enfocado en gestión de logs.
+* Descripción: Conjunto de herramientas para gestión y análisis de logs. Elasticsearch almacena, Logstash procesa y Kibana visualiza.
 
- * Elasticsearch almacena datos, Logstash procesa y Kibana los visualiza.
+* Ventajas: Muy potente para manejar grandes volúmenes de registros.
 
- * Es popular para analizar grandes volúmenes de registros.
+* Desventajas: Consume muchos recursos y puede ser complejo de configurar.
 
-### OpenTelemetry:
+### OpenTelemetry
 
- * Proyecto de código abierto que define estándares para recolectar métricas, logs y trazas.
+* Descripción: Proyecto de código abierto que define estándares para recolectar métricas, logs y trazas. Se integra con múltiples backends (Prometheus, Jaeger, etc.).
 
- * Se integra con múltiples herramientas (Prometheus, Jaeger, Grafana).
+* Ventajas: Evita dependencia de una sola herramienta, altamente flexible.
 
- * Su ventaja es que evita quedar atado a una sola solución.
+* Desventajas: Aún en evolución, puede requerir esfuerzo de integración.
 
-### Datadog:
+### Datadog
 
- * Plataforma comercial que ofrece monitoreo, logging, tracing y seguridad en un mismo servicio.
+* Descripción: Plataforma comercial “todo en uno” que ofrece monitoreo, trazabilidad, logs y seguridad.
 
- * Ideal para empresas que buscan una solución todo-en-uno sin preocuparse por la infraestructura.
+* Ventajas: Fácil de usar, muy completa y sin necesidad de mantener infraestructura propia.
 
- * Es de pago, aunque tiene pruebas gratuitas.
+* Desventajas: Es de pago y puede ser costosa en sistemas grandes.
 
-### New Relic:
+### New Relic
 
- * Servicio comercial muy usado para Application Performance Monitoring (APM).
+* Descripción: Servicio de Application Performance Monitoring (APM). Muy popular en aplicaciones web y móviles.
 
- * Permite analizar el rendimiento de aplicaciones, detectar errores y optimizar la experiencia del usuario.
+* Ventajas: Gran detalle en rendimiento de aplicaciones, experiencia de usuario y métricas.
 
- * Tiene planes gratuitos limitados y opciones de pago con más funciones.
+* Desventajas: Su versión gratuita es limitada; la completa es de pago.
 
 ## 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
 
