@@ -3,9 +3,10 @@ Observabilidad en Microservicios
 Parcial 2
 
 Hecho por: 
+* Camilo Otalora
 * Julián Pedraza
 * Joel Alba 
-* Camilo Otalora
+
 
 # 1. Introducción a la Observabilidad
 
