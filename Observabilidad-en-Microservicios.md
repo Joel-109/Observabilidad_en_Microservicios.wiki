@@ -278,7 +278,7 @@ New Relic es otra plataforma SaaS de observabilidad muy popular en grandes organ
 
 * Desventajas: puede ser costoso a gran escala, menos personalizable que soluciones open source, consumo de recursos del agente en aplicaciones críticas.
 
-# 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. "Se puede expandir, modificarlo como gustes"
+# 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. "
 
 Respuesta formal:
 
@@ -291,22 +291,13 @@ Cuando algo no funciona en una aplicación hecha de microservicios:
 3. Tracing → Te dice exactamente en qué servicio se trabó el proceso.
 Con esa información, los equipos pueden resolver el problema mucho más rápido y evitar que se repita.
 
+# 5. Prueba de Concepto
 
-## 5. Configuración de alertas y dashboards. "Se debe cambiar esto, simulación "
- * Prueba de Concepto (PoC): 
- * Configurar un dashboard de Grafana para monitorear un sistema de microservicios
+En lo que concierne a la prueba de concepto, se realizó una medición de variables de un computador, tales como temperatura de la CPU, memoria RAM disponible, entre otras, mediante el uso de NodeExporter. Del mismo modo, se utilizó Proteus, encargado de recopilar la data expuesta de NodeExporter cada 15 segundos, para posteriormente ser graficada en grafana, permitiendo una visualización de las variables del equipo de una manera más comprensible y eficaz. De esta manera, se ejecutaron instrucciones que permitieron modificar ciertas métricas, con el fin de visualizar los cambios y la transición de las variables en el tiempo, resaltando la importancia de la observabilidad en el mundo laboral.
 
-Respuesta formal:
-Las alertas son reglas configuradas sobre métricas que notifican a los equipos cuando se superan ciertos umbrales (ejemplo: uso de CPU > 80%). Los dashboards son interfaces gráficas, usualmente creadas en herramientas como Grafana, que permiten visualizar en tiempo real indicadores clave del sistema, facilitando el análisis y la toma de decisiones.
-Explicación didáctica:
-* Alertas: Son como alarmas. Se activan cuando algo sobrepasa un límite, por ejemplo, si un servicio usa demasiada memoria o deja de responder. Sirven para reaccionar a tiempo.
-* Dashboards (tableros): Son como el panel de control de un avión. Muestran en gráficos lo más importante del sistema: errores, velocidad de respuesta, cantidad de usuarios, etc. Gracias a ellos se puede ver la “salud” del sistema de un vistazo.
+**Link del Video Demostrativo de la PoC**:https://youtu.be/OW4XGX5pBbQ
 
-
-
-
-
-## 6. Referencias :D
+## 6. Referencias 
 
 [1] IBM. (s.f.). ¿Qué es la observabilidad? Recuperado el 27 de septiembre de 2025, de https://www.ibm.com/mx-es/think/topics/observability
 
