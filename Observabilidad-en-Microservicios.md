@@ -298,6 +298,7 @@ En lo que concierne a la prueba de concepto, se realizó una medición de variab
 
 **Link del Video Demostrativo de la PoC**:https://youtu.be/OW4XGX5pBbQ
 
+![DashBoard](https://github.com/Joel-109/Observabilidad_en_Microservicios/blob/main/Screenshot%20from%202025-09-28%2023-35-47.png)
 ## 6. Referencias 
 
 [1] IBM. (s.f.). ¿Qué es la observabilidad? Recuperado el 27 de septiembre de 2025, de https://www.ibm.com/mx-es/think/topics/observability
