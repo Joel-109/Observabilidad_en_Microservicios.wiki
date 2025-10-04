@@ -317,7 +317,12 @@ Cuando algo no funciona en una aplicación hecha de microservicios:
 
 Con esa información, los equipos pueden resolver el problema mucho más rápido y evitar que se repita. De esta manera, las alertas es un aspecto esencial en la observabilidad de microservicios, ya que brindarán únicamente notificaciones frente a los incidentes más importantes, garantizando la adecuada distribución del equipo a las áreas que más requieren de soporte, con el fin de concetrar esfuerzos. De esta manera, las alertas y notificaciones son creadas a partir de umbrales o condiciones, tales como bajo espacio en disco, altas temperaturas, entre otros. 
 
-Por otro lado, aspectos cómo la redundancia del sistema permitirán reaccionar frente a fallos en un componente principal, garantizando al continuo funcionamiento del sistema.
+Por otro lado, aspectos cómo la redundancia del sistema permitirán reaccionar frente a fallos en un componente principal, garantizando al continuo funcionamiento del sistema. En este sentido, algunas otras estrategias para la solución de fallos son:
+
+- Rollback: En caso de que la versión nueva este fallando, se devuelve a la versión previa más estable.
+- CircuitBreaker: Evitan que un sistema afecte a los demás, de modo que si falla un microservicio, no afecta a los otros, sino que se retorna un mensaje de indisponibilidad del servicio.
+- Autoescalado: Consiste en la creación de más contenedores o microservicios frente a un aumento de carga significativo, definido usualmente por un umbral.
+- Caché y Fallback: La caché guarda consultas y operaciones realizadas, evitando volver a hacer recalcular. El fallback es el plan de respaldo, que devuelve un aproximado o una respuesta controlada, frente al fallo del microservicio.
 
 
 # 5. Prueba de Concepto
