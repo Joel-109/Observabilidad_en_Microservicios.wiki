@@ -222,6 +222,20 @@ En lo referente al funcionamiento de Prometheus, se tienen los siguientes compon
 
 Grafana es una plataforma de visualización de datos que se integra con múltiples fuentes como Prometheus, MySQL, ElasticSearch o InfluxDB, y permite crear dashboards interactivos donde las métricas se muestran en gráficos, tablas o alertas visuales. Se utiliza para tener una vista centralizada y en tiempo real del estado de un sistema, mostrar información de forma clara a equipos de operaciones o gerencia, y en proyectos donde es necesario identificar patrones de manera visual.
 
+Funcionalidades principales
+
+* Visualización: Transforma los datos en gráficos, mapas de calor, histogramas y otras visualizaciones interactivas y personalizables para facilitar la comprensión.
+
+* Conectividad de datos: Se conecta a una amplia gama de fuentes de datos, tanto de bases de datos de series de tiempo (como Prometheus e InfluxDB) como de bases de datos relacionales (como MySQL y PostgreSQL), servicios en la nube (como AWS CloudWatch) y más.
+
+* Alertas: Permite configurar alertas basadas en umbrales o anomalías en los datos para notificar a los equipos a través de varios canales, como correo electrónico, Slack o PagerDuty.
+
+* Observabilidad: Se utiliza para analizar métricas, registros (logs) y rastreos (traces), ofreciendo una visión completa del comportamiento de los sistemas.
+
+* Análisis: Ofrece funcionalidades para explorar datos, realizar consultas ad-hoc y comparar diferentes rangos de tiempo o fuentes de datos.
+
+* Dashboards compartibles: Los cuadros de mando se pueden compartir fácilmente con otros miembros o equipos de la organización, fomentando una cultura orientada a los datos.
+
 **Ventajas:**
 
 * Gratuito y de código abierto (con versión empresarial de pago).
