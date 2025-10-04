@@ -254,6 +254,21 @@ Funcionalidades principales
 
 Jaeger es una herramienta de trazabilidad distribuida creada por Uber y actualmente parte de la CNCF. Permite seguir el recorrido de una petición a través de distintos microservicios, identificando dónde se producen retrasos o errores, lo que la hace especialmente útil en arquitecturas complejas donde los problemas no se detectan fácilmente con solo métricas o logs. Se utiliza para diagnosticar problemas de rendimiento en microservicios, detectar cuellos de botella en flujos de datos y en entornos que emplean Kubernetes, Istio y OpenTelemetry.
 
+Cómo funciona Jaeger
+
+Jaeger se basa en los conceptos de trazabilidad distribuida, que se fundamentan en dos componentes principales: 
+
+* Spans (tramos): Una unidad lógica de trabajo que representa una operación individual (por ejemplo, una llamada HTTP o una consulta a una base de datos) dentro de una traza. Cada tramo incluye el nombre de la operación, la hora de inicio, la duración y metadatos relevantes.
+* Trace (traza): Una colección de tramos que pertenecen a la misma transacción. Representa el recorrido completo de una solicitud a través de múltiples microservicios. 
+
+El proceso de rastreo en Jaeger sigue estos pasos: 
+
+* Instrumentación: Las aplicaciones se instrumentan con bibliotecas cliente de Jaeger (ahora sustituidas en gran medida por los SDK de OpenTelemetry) para generar datos de rastreo.
+* Generación de trazas: Cuando se ejecuta la aplicación, se crea una traza con un ID único para cada solicitud. A medida que la solicitud pasa por los diferentes microservicios, se generan tramos que registran cada operación.
+* Propagación de contexto: Jaeger propaga los identificadores de la traza (el ID de la traza y del tramo padre) entre servicios para conectar todos los tramos relacionados con una misma transacción.
+* Recopilación y almacenamiento: Un agente de Jaeger (o un recopilador de OpenTelemetry) recibe los datos de rastreo y los envía a un componente de recopilación, que los almacena en un backend de almacenamiento persistente como Elasticsearch o Cassandra.
+* Visualización: La interfaz de usuario (IU) de Jaeger permite a los desarrolladores buscar, filtrar y visualizar las trazas para analizar el comportamiento del sistema. 
+
 **Ventajas:**
 
 * Gratuito y de código abierto.
