@@ -208,6 +208,16 @@ Prometheus es una herramienta de código abierto creada por SoundCloud y actualm
 
 * Puede requerir configuración compleja en sistemas grandes.
 
+En lo referente al funcionamiento de Prometheus, se tienen los siguientes componentes princiapes:
+
+**Recopilación de datos:** Un servidor Prometheus se configura para extraer periódicamente métricas de los endpoints HTTP en destinos designados, como aplicaciones o servidores.
+
+**Base de datos de series temporales:** Las métricas numéricas recopiladas se almacenan con una marca de tiempo y un conjunto de pares clave-valor (etiquetas) que proporcionan contexto, como instance="web-server-1".
+
+**PromQL:** El lenguaje de consulta Prometheus (PromQL) se utiliza para filtrar, agregar y analizar los datos de series temporales. 
+
+**Visualización:** si bien Prometheus tiene una interfaz web básica, la mayoría de los usuarios la integran con Grafana, una poderosa herramienta de visualización que crea paneles a partir de las métricas recopiladas.
+
 ## 3.2 Grafana:
 
 Grafana es una plataforma de visualización de datos que se integra con múltiples fuentes como Prometheus, MySQL, ElasticSearch o InfluxDB, y permite crear dashboards interactivos donde las métricas se muestran en gráficos, tablas o alertas visuales. Se utiliza para tener una vista centralizada y en tiempo real del estado de un sistema, mostrar información de forma clara a equipos de operaciones o gerencia, y en proyectos donde es necesario identificar patrones de manera visual.
@@ -279,7 +289,7 @@ New Relic es otra plataforma SaaS de observabilidad muy popular en grandes organ
 
 * Desventajas: puede ser costoso a gran escala, menos personalizable que soluciones open source, consumo de recursos del agente en aplicaciones críticas.
 
-# 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. "
+# 4. Cómo detectar y solucionar fallos en microservicios con observabilidad. 
 
 Respuesta formal:
 
@@ -290,7 +300,11 @@ Cuando algo no funciona en una aplicación hecha de microservicios:
 1. Métricas → Te avisan que algo anda mal (ejemplo: el tiempo de respuesta está muy alto).
 2. Logs → Te cuentan la historia de lo que pasó justo antes del error.
 3. Tracing → Te dice exactamente en qué servicio se trabó el proceso.
-Con esa información, los equipos pueden resolver el problema mucho más rápido y evitar que se repita.
+
+Con esa información, los equipos pueden resolver el problema mucho más rápido y evitar que se repita. De esta manera, las alertas es un aspecto esencial en la observabilidad de microservicios, ya que brindarán únicamente notificaciones frente a los incidentes más importantes, garantizando la adecuada distribución del equipo a las áreas que más requieren de soporte, con el fin de concetrar esfuerzos. De esta manera, las alertas y notificaciones son creadas a partir de umbrales o condiciones, tales como bajo espacio en disco, altas temperaturas, entre otros. 
+
+Por otro lado, aspectos cómo la redundancia del sistema permitirán reaccionar frente a fallos en un componente principal, garantizando al continuo funcionamiento del sistema.
+
 
 # 5. Prueba de Concepto
 
@@ -334,3 +348,9 @@ Medium (Cloud Native Daily) – Harnessing OpenTelemetry with Jaeger, ELK and Pr
 
 Grafana Labs – Jaeger Data Source. Documentación oficial de cómo Grafana integra Jaeger para trazabilidad.
 [https://grafana.com/docs/grafana/latest/datasources/jaeger/](https://grafana.com/docs/grafana/latest/datasources/jaeger/?utm_source=chatgpt.com)
+
+Delfia - Estrategias de Observabilidad para respuestas rápidas en TI
+https://cl.delfia.tech/blog/2025/03/28/estrategias-de-observabilidad-para-respuestas-rapidas-en-ti/
+
+Medium - Observability in Modern Microservices Architecture
+https://medium.com/squareops/observability-in-modern-microservices-architecture-40b9ad5d7f06
